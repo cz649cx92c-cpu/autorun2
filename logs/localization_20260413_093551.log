@@ -1,0 +1,369 @@
+... logging to /root/ugv/autorun2/logs/ros/1bad43d2-36d9-11f1-a8d0-c0f535413ffc/roslaunch-orangepi5pro-11017.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/root/ugv/autorun2/vendor/odin_ros_driver/launch_ROS1/odin1_ros1.launch
+[1mstarted roslaunch server http://orangepi5pro:34899/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /cloud_reprojection_node/calib_file_path: /root/catkin_ws/s...
+ * /cloud_reprojection_node/register_keys/cloud_raw_confidence_threshold: 35
+ * /cloud_reprojection_node/register_keys/custom_init_pos: [0.0, 0.0, 0.0, 0...
+ * /cloud_reprojection_node/register_keys/custom_map_mode: 1
+ * /cloud_reprojection_node/register_keys/devstatuslog: 1
+ * /cloud_reprojection_node/register_keys/dtof_fps: 100
+ * /cloud_reprojection_node/register_keys/enable_imu_smooth: 0
+ * /cloud_reprojection_node/register_keys/image_mask_abs_path: 
+ * /cloud_reprojection_node/register_keys/imu_smooth_frequency: 400
+ * /cloud_reprojection_node/register_keys/mapping_result_dest_dir: 
+ * /cloud_reprojection_node/register_keys/mapping_result_file_name: 
+ * /cloud_reprojection_node/register_keys/overlay_alpha: 0.6
+ * /cloud_reprojection_node/register_keys/overlay_camera_topic: /odin1/image/undi...
+ * /cloud_reprojection_node/register_keys/overlay_output_topic: /odin1/overlay_image
+ * /cloud_reprojection_node/register_keys/overlay_reprojected_topic: /odin1/reprojecte...
+ * /cloud_reprojection_node/register_keys/pubintensitygray: 0
+ * /cloud_reprojection_node/register_keys/recorddata: 0
+ * /cloud_reprojection_node/register_keys/relocalization_map_abs_path: 
+ * /cloud_reprojection_node/register_keys/resetalgo: 0
+ * /cloud_reprojection_node/register_keys/save_log: 0
+ * /cloud_reprojection_node/register_keys/send_odom_baselink_tf: 1
+ * /cloud_reprojection_node/register_keys/sendcloudrender: 1
+ * /cloud_reprojection_node/register_keys/sendcloudslam: 1
+ * /cloud_reprojection_node/register_keys/senddepth: 0
+ * /cloud_reprojection_node/register_keys/senddtof: 1
+ * /cloud_reprojection_node/register_keys/sendimagemask: 0
+ * /cloud_reprojection_node/register_keys/sendimu: 1
+ * /cloud_reprojection_node/register_keys/sendodom: 1
+ * /cloud_reprojection_node/register_keys/sendoverlay: 0
+ * /cloud_reprojection_node/register_keys/sendreprojection: 0
+ * /cloud_reprojection_node/register_keys/sendrgb: 1
+ * /cloud_reprojection_node/register_keys/sendrgbcompressed: 1
+ * /cloud_reprojection_node/register_keys/sendrgbundistort: 0
+ * /cloud_reprojection_node/register_keys/showcamerapose: 1
+ * /cloud_reprojection_node/register_keys/showpath: 1
+ * /cloud_reprojection_node/register_keys/streamctrl: 1
+ * /cloud_reprojection_node/register_keys/strict_usb3.0_check: 0
+ * /cloud_reprojection_node/register_keys/use_host_ros_time: 0
+ * /host_sdk_sample/config_file: /root/catkin_ws/s...
+ * /image_overlay_node/register_keys/cloud_raw_confidence_threshold: 35
+ * /image_overlay_node/register_keys/custom_init_pos: [0.0, 0.0, 0.0, 0...
+ * /image_overlay_node/register_keys/custom_map_mode: 1
+ * /image_overlay_node/register_keys/devstatuslog: 1
+ * /image_overlay_node/register_keys/dtof_fps: 100
+ * /image_overlay_node/register_keys/enable_imu_smooth: 0
+ * /image_overlay_node/register_keys/image_mask_abs_path: 
+ * /image_overlay_node/register_keys/imu_smooth_frequency: 400
+ * /image_overlay_node/register_keys/mapping_result_dest_dir: 
+ * /image_overlay_node/register_keys/mapping_result_file_name: 
+ * /image_overlay_node/register_keys/overlay_alpha: 0.6
+ * /image_overlay_node/register_keys/overlay_camera_topic: /odin1/image/undi...
+ * /image_overlay_node/register_keys/overlay_output_topic: /odin1/overlay_image
+ * /image_overlay_node/register_keys/overlay_reprojected_topic: /odin1/reprojecte...
+ * /image_overlay_node/register_keys/pubintensitygray: 0
+ * /image_overlay_node/register_keys/recorddata: 0
+ * /image_overlay_node/register_keys/relocalization_map_abs_path: 
+ * /image_overlay_node/register_keys/resetalgo: 0
+ * /image_overlay_node/register_keys/save_log: 0
+ * /image_overlay_node/register_keys/send_odom_baselink_tf: 1
+ * /image_overlay_node/register_keys/sendcloudrender: 1
+ * /image_overlay_node/register_keys/sendcloudslam: 1
+ * /image_overlay_node/register_keys/senddepth: 0
+ * /image_overlay_node/register_keys/senddtof: 1
+ * /image_overlay_node/register_keys/sendimagemask: 0
+ * /image_overlay_node/register_keys/sendimu: 1
+ * /image_overlay_node/register_keys/sendodom: 1
+ * /image_overlay_node/register_keys/sendoverlay: 0
+ * /image_overlay_node/register_keys/sendreprojection: 0
+ * /image_overlay_node/register_keys/sendrgb: 1
+ * /image_overlay_node/register_keys/sendrgbcompressed: 1
+ * /image_overlay_node/register_keys/sendrgbundistort: 0
+ * /image_overlay_node/register_keys/showcamerapose: 1
+ * /image_overlay_node/register_keys/showpath: 1
+ * /image_overlay_node/register_keys/streamctrl: 1
+ * /image_overlay_node/register_keys/strict_usb3.0_check: 0
+ * /image_overlay_node/register_keys/use_host_ros_time: 0
+ * /pcd2depth_node/calib_file_path: /root/catkin_ws/s...
+ * /pcd2depth_node/register_keys/cloud_raw_confidence_threshold: 35
+ * /pcd2depth_node/register_keys/custom_init_pos: [0.0, 0.0, 0.0, 0...
+ * /pcd2depth_node/register_keys/custom_map_mode: 1
+ * /pcd2depth_node/register_keys/devstatuslog: 1
+ * /pcd2depth_node/register_keys/dtof_fps: 100
+ * /pcd2depth_node/register_keys/enable_imu_smooth: 0
+ * /pcd2depth_node/register_keys/image_mask_abs_path: 
+ * /pcd2depth_node/register_keys/imu_smooth_frequency: 400
+ * /pcd2depth_node/register_keys/mapping_result_dest_dir: 
+ * /pcd2depth_node/register_keys/mapping_result_file_name: 
+ * /pcd2depth_node/register_keys/overlay_alpha: 0.6
+ * /pcd2depth_node/register_keys/overlay_camera_topic: /odin1/image/undi...
+ * /pcd2depth_node/register_keys/overlay_output_topic: /odin1/overlay_image
+ * /pcd2depth_node/register_keys/overlay_reprojected_topic: /odin1/reprojecte...
+ * /pcd2depth_node/register_keys/pubintensitygray: 0
+ * /pcd2depth_node/register_keys/recorddata: 0
+ * /pcd2depth_node/register_keys/relocalization_map_abs_path: 
+ * /pcd2depth_node/register_keys/resetalgo: 0
+ * /pcd2depth_node/register_keys/save_log: 0
+ * /pcd2depth_node/register_keys/send_odom_baselink_tf: 1
+ * /pcd2depth_node/register_keys/sendcloudrender: 1
+ * /pcd2depth_node/register_keys/sendcloudslam: 1
+ * /pcd2depth_node/register_keys/senddepth: 0
+ * /pcd2depth_node/register_keys/senddtof: 1
+ * /pcd2depth_node/register_keys/sendimagemask: 0
+ * /pcd2depth_node/register_keys/sendimu: 1
+ * /pcd2depth_node/register_keys/sendodom: 1
+ * /pcd2depth_node/register_keys/sendoverlay: 0
+ * /pcd2depth_node/register_keys/sendreprojection: 0
+ * /pcd2depth_node/register_keys/sendrgb: 1
+ * /pcd2depth_node/register_keys/sendrgbcompressed: 1
+ * /pcd2depth_node/register_keys/sendrgbundistort: 0
+ * /pcd2depth_node/register_keys/showcamerapose: 1
+ * /pcd2depth_node/register_keys/showpath: 1
+ * /pcd2depth_node/register_keys/streamctrl: 1
+ * /pcd2depth_node/register_keys/strict_usb3.0_check: 0
+ * /pcd2depth_node/register_keys/use_host_ros_time: 0
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    cloud_reprojection_node (odin_ros_driver/cloud_reprojection_node)
+    host_sdk_sample (odin_ros_driver/host_sdk_sample)
+    image_overlay_node (odin_ros_driver/image_overlay_node)
+    pcd2depth_node (odin_ros_driver/pcd2depth_node)
+
+auto-starting new master
+[1mprocess[master]: started with pid [11071][0m
+[1mROS_MASTER_URI=http://localhost:11311[0m
+]2;/root/ugv/autorun2/vendor/odin_ros_driver/launch_ROS1/odin1_ros1.launch http://localhost:11311
+[1msetting /run_id to 1bad43d2-36d9-11f1-a8d0-c0f535413ffc[0m
+[1mprocess[rosout-1]: started with pid [11088][0m
+started core service [/rosout]
+[1mprocess[host_sdk_sample-2]: started with pid [11099][0m
+[1mprocess[pcd2depth_node-3]: started with pid [11100][0m
+[1mprocess[cloud_reprojection_node-4]: started with pid [11101][0m
+[1mprocess[image_overlay_node-5]: started with pid [11102][0m
+[0m[INFO] [1776044153.916429212]: Cloud reprojection will not be published.[0m
+[0m[INFO] [1776044153.905798322]: Depth image will not be published.[0m
+[1m[cloud_reprojection_node-4] process has finished cleanly
+log file: /root/ugv/autorun2/logs/ros/1bad43d2-36d9-11f1-a8d0-c0f535413ffc/cloud_reprojection_node-4*.log[0m
+[1m[pcd2depth_node-3] process has finished cleanly
+log file: /root/ugv/autorun2/logs/ros/1bad43d2-36d9-11f1-a8d0-c0f535413ffc/pcd2depth_node-3*.log[0m
+[0m[INFO] [1776044156.513510528]: Command file path set to: /tmp/odin_command.txt[0m
+Loading config file: /root/ugv/autorun2/vendor/odin_ros_driver/config/control_command.yaml
+Config file content:
+register_keys:
+  # if off, allow connection even if usb connection is below usb 3.0
+  # ATTENTION: usb 3.0 is always recommended, as advance functionality like SLAM mode requires usb 3.0 for reliable map file transfer
+  strict_usb3.0_check: 0  # 0: off: 1: on;
+
+  # 0: use odin internal system time as data time stamp, typical and recommended;
+  # 1: use host ros time (upon receive) as data time stamp, only use if you specifically require this setup, not recommended for most users
+  # 2: align odin1 time to host time, timestamp is the sensor data reception time on host time axis
+  use_host_ros_time: 2
+
+  streamctrl: 1           # 0: off; 1: on
+
+  # original rgb data in jpeg format from device
+  sendrgbcompressed: 1    # 0: off; 1: on
+
+  # RGB data, decoded from original jpeg data from device, bgr8 format
+  # Processed on host device
+  sendrgb: 1              # 0: off; 1: on
+
+  # undistort rgb image processed from decoded rgb data.
+  # depends on sendrgb. related camera parameters can be found in ws/src/odin_ros_driver/config/calib.yaml
+  # Processed on host device
+  sendrgbundistort: 0    # 0: off; 1: on.
+
+  # IMU data
+  sendimu: 1
+
+  # SDK IMU smooth sending feature
+  # When enabled, SDK will send IMU data at precise intervals (default 400Hz) 
+  # using a dedicated high-priority thread to reduce jitter and timing variance
+  enable_imu_smooth: 1
+
+  # SDK IMU smooth sending frequency in Hz (only effective when enable_imu_smooth = 1)
+  imu_smooth_frequency: 400
+
+  # Odometry data
+  sendodom: 1             # 0: off; 1: on
+
+  # TF from odom to base_link. Leave it on unless you specifically need it off.
+  # ATTENTION: critical for rviz to show cloud_raw.
+  send_odom_baselink_tf: 1 # 0: off; 1: on.
+
+  # raw dtof data
+  senddtof: 1             # 0: off; 1: on
+  cloud_raw_confidence_threshold: 35 # please refer to readme for more details
+  
+  # dtof sensor frame rate. Supported values: 100 (10fps) or 145 (14.5fps)
+  # Higher frame rate provides smoother point cloud data but may increase data bandwidth
+  # Note: value is multiplied by 10 (e.g., 145 means 14.5fps)
+  dtof_fps: 100           # 100: 10fps; 145: 14.5fps
+
+  # slam cloud data
+  sendcloudslam: 1        # 0: off; 1: on
+
+  # processed with raw point cloud, rgb image, and calib.yaml from device
+  # Processed on host device
+  sendcloudrender: 1      # 0: off; 1: on
+
+  # depth completion demo, high computing resource usage. 
+  # for more information please refer to the readme file.
+  # Processed on host device
+  senddepth: 0            # 0: off; 1: on
+
+  # cloud reprojection demo, projects cloud_slam to camera image using odometry
+  # Processed on host device
+  sendreprojection: 0    # 0: off; 1: on
+
+  # image overlay settings - overlays reprojected points on camera image
+  # Processed on host device
+  sendoverlay: 0                                    # 0: off; 1: on
+  overlay_reprojected_topic: "/odin1/reprojected_image"  # reprojected image topic
+  overlay_camera_topic: "/odin1/image/undistorted"       # camera image topic (undistorted)
+  overlay_output_topic: "/odin1/overlay_image"           # output overlay image topic
+  overlay_alpha: 0.6                                     # blend alpha (0.0-1.0, higher = more reproj color)
+
+  # record rgb, odometry, and slam cloud data as proprietary olx format for further processing in MindCloud(TM) software. 
+  # save path: ws/src/odin_ros_driver/recorddata/{record_start_time}/
+  # ATTENTION: please copy the full folder for post-processing.
+  recorddata: 0           # 0: off; 1: on
+
+  # Save device runtime status info to ws/src/odin_ros_driver/log/Driver_{drvier_start_time}/Conn_{device_connection_time}/dev_status.csv
+  devstatuslog: 1         # 0: off; 1: on.
+
+  save_log: 0 # 0: off; 1: on; 
+
+  # raw dtof sensor intensity data in gray format, mostly for debug purpose.
+  pubintensitygray: 0     # 0: off; 1: on
+
+  showpath: 1
+  showcamerapose: 1
+  
+  custom_map_mode: 2
+  custom_init_pos: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  relocalization_map_abs_path: "/root/ugv/autorun2/maps/map_20260410_183858/map_20260410_183858.bin"
+
+  # To get the mapping result file, please use the set_param.sh script provided: "./set_param.sh save_map 1"
+  mapping_result_dest_dir: ""
+  mapping_result_file_name: ""
+
+  # Image mask transfer settings
+  sendimagemask: 0        # 0: off; 1: on - transfer image mask to device on startup
+  image_mask_abs_path: "" # absolute path to the image mask file (e.g., /path/to/mask.png(1600x1296 resolution)
+
+  # Algorithm reset settings
+  resetalgo: 0
+
+--- End of file ---
+Found 37 keys in config
+Loaded key: strict_usb3.0_check = 0
+Loaded key: use_host_ros_time = 2
+Loaded key: streamctrl = 1
+Loaded key: sendrgbcompressed = 1
+Loaded key: sendrgb = 1
+Loaded key: sendrgbundistort = 0
+Loaded key: sendimu = 1
+Loaded key: enable_imu_smooth = 1
+Loaded key: imu_smooth_frequency = 400
+Loaded key: sendodom = 1
+Loaded key: send_odom_baselink_tf = 1
+Loaded key: senddtof = 1
+Loaded key: cloud_raw_confidence_threshold = 35
+Loaded key: dtof_fps = 100
+Loaded key: sendcloudslam = 1
+Loaded key: sendcloudrender = 1
+Loaded key: senddepth = 0
+Loaded key: sendreprojection = 0
+Loaded key: sendoverlay = 0
+Failed to parse key overlay_reprojected_topic: yaml-cpp: error at line 71, column 30: bad conversion
+Failed to parse key overlay_camera_topic: yaml-cpp: error at line 72, column 25: bad conversion
+Failed to parse key overlay_output_topic: yaml-cpp: error at line 73, column 25: bad conversion
+Failed to parse key overlay_alpha: yaml-cpp: error at line 74, column 18: bad conversion
+Loaded key: recorddata = 0
+Loaded key: devstatuslog = 1
+Loaded key: save_log = 0
+Loaded key: pubintensitygray = 0
+Loaded key: showpath = 1
+Loaded key: showcamerapose = 1
+Loaded custom parameter (int): map_mode = 2
+Loaded custom parameter (float array): init_pos = [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 1.0000]
+Loaded key: relocalization_map_abs_path = /root/ugv/autorun2/maps/map_20260410_183858/map_20260410_183858.bin
+Loaded key: mapping_result_dest_dir = 
+Loaded key: mapping_result_file_name = 
+Loaded key: sendimagemask = 0
+Loaded key: image_mask_abs_path = 
+Loaded key: resetalgo = 0
+Configuration Keys:
+  cloud_raw_confidence_threshold: 35
+  devstatuslog: 1
+  dtof_fps: 100
+  enable_imu_smooth: 1
+  imu_smooth_frequency: 400
+  pubintensitygray: 0
+  recorddata: 0
+  resetalgo: 0
+  save_log: 0
+  send_odom_baselink_tf: 1
+  sendcloudrender: 1
+  sendcloudslam: 1
+  senddepth: 0
+  senddtof: 1
+  sendimagemask: 0
+  sendimu: 1
+  sendodom: 1
+  sendoverlay: 0
+  sendreprojection: 0
+  sendrgb: 1
+  sendrgbcompressed: 1
+  sendrgbundistort: 0
+  showcamerapose: 1
+  showpath: 1
+  streamctrl: 1
+  strict_usb3.0_check: 0
+  use_host_ros_time: 2
+  image_mask_abs_path: 
+  mapping_result_dest_dir: 
+  mapping_result_file_name: 
+  relocalization_map_abs_path: /root/ugv/autorun2/maps/map_20260410_183858/map_20260410_183858.bin
+Custom Parameters:
+  init_pos: (size=28 bytes) = [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 1.0000]
+  map_mode: (size=4 bytes) = 2
+[image_overlay_node-5] killing on exit[host_sdk_sample-2] killing on exit
+
+[0m[INFO] [1776044153.939447399]: Subscribing to: /odin1/reprojected_image and /odin1/image/undistorted[0m
+[0m[INFO] [1776044153.941528427]: Publishing to: /odin1/overlay_image (alpha=0.60)[0m
+[0m[INFO] [1776044153.951226866]: ImageOverlayNode initialized (no-sync mode)[0m
+custom_map_mode = 2
+[1;34m[2026:04:13:09:35:56][DEBUG][logger.cpp:log_config:29]: init loglevel 3.
+[0m[1;34m[2026:04:13:09:35:56][DEBUG][lib_usb.cpp:xfer_init:267]: registerd hotplug_callback for device 2207:0019 on ARRIVED and LEFT
+[0m[1;32m[2026:04:13:09:35:56][INFO][lib_usb.cpp:event_monitor_routine:125]: enter event monitor.
+[0m[1;32m[2026:04:13:09:35:56][INFO][lib_usb.cpp:event_monitor_routine:131]: check if devcie 2207:0019 already attached.
+[0m[1;32m[2026:04:13:09:35:56][INFO][api.cpp:lidar_system_init:902]: Publisher threads started (main + dedicated IMU)
+[0m[1;32m[2026:04:13:09:35:56][INFO][api.cpp:lidar_system_init:907]: IMU smooth sender disabled by default (call lidar_enable_imu_smooth_sending(1) to enable)
+[0m[1;32m[2026:04:13:09:35:56][INFO][api.cpp:setup_realtime_thread:326]: [IMU RT] Thread scheduling: SCHED_FIFO, priority: 70
+[0m[1;34m[2026:04:13:09:35:56][DEBUG][lib_usb.cpp:enumerate_usb_status:587]: usb device 2207:0019 currently not attach.
+[0m[1;32m[2026:04:13:09:35:56][INFO][lib_usb.cpp:event_monitor_routine:143]: start listening usb event. further connection should be handled by hotplug_callback.
+[0m[1;32m[2026:04:13:09:35:56][INFO][api.cpp:lidar_enable_imu_smooth_sending:1934]: [IMU Smooth] Smooth sending enabled
+[0m[1;32m[2026:04:13:09:35:56][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 400 Hz (interval: 2500 us)
+[0m[0m[INFO] [1776044156.525668576]: Enabling SDK IMU smooth sending at 400 Hz[0m
+[1;32m[2026:04:13:09:35:56][INFO][api.cpp:setup_realtime_thread:317]: [IMU RT] CPU affinity set to core 1
+[0m[1;32m[2026:04:13:09:35:56][INFO][api.cpp:setup_realtime_thread:326]: [IMU RT] Thread scheduling: SCHED_FIFO, priority: 80
+[0m[1;32m[2026:04:13:09:35:56][INFO][api.cpp:imu_smooth_sender_routine:368]: [IMU RT] Real-time scheduling enabled for IMU sender
+[0m[0m[INFO] [1776044159.162261390]: Received signal 2, shutting down...[0m
+[0m[INFO] [1776044159.162406931]: Deinitializing lidar system...[0m
+[1;32m[2026:04:13:09:35:59][INFO][api.cpp:imu_smooth_sender_routine:489]: [IMU RT] Sender thread exiting
+[0m[1;32m[2026:04:13:09:35:59][INFO][api.cpp:lidar_system_deinit:936]: IMU smooth sender thread stopped
+[0m[1;32m[2026:04:13:09:35:59][INFO][api.cpp:imu_publisher_thread_routine:231]: [IMU Publisher] Thread exiting
+[0m[1;32m[2026:04:13:09:35:59][INFO][lib_usb.cpp:event_monitor_routine:149]: event_monitor_routine thread exit.
+[0m[1;34m[2026:04:13:09:35:59][DEBUG][protocol.cpp:sender_deinit:319]: Sender helper thread destroyed
+[0msdk deinit complete
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

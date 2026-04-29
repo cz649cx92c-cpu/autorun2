@@ -1,0 +1,1462 @@
+... logging to /root/ugv/autorun2/logs/ros/8427a02a-36e7-11f1-b1a5-c0f535413ffc/roslaunch-orangepi5pro-22049.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/root/ugv/autorun2/vendor/odin_ros_driver/launch_ROS1/odin1_ros1.launch
+[1mstarted roslaunch server http://orangepi5pro:33389/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /cloud_reprojection_node/calib_file_path: /root/catkin_ws/s...
+ * /cloud_reprojection_node/register_keys/cloud_raw_confidence_threshold: 35
+ * /cloud_reprojection_node/register_keys/custom_init_pos: [0.0, 0.0, 0.0, 0...
+ * /cloud_reprojection_node/register_keys/custom_map_mode: 1
+ * /cloud_reprojection_node/register_keys/devstatuslog: 1
+ * /cloud_reprojection_node/register_keys/dtof_fps: 100
+ * /cloud_reprojection_node/register_keys/enable_imu_smooth: 0
+ * /cloud_reprojection_node/register_keys/image_mask_abs_path: 
+ * /cloud_reprojection_node/register_keys/imu_smooth_frequency: 400
+ * /cloud_reprojection_node/register_keys/mapping_result_dest_dir: 
+ * /cloud_reprojection_node/register_keys/mapping_result_file_name: 
+ * /cloud_reprojection_node/register_keys/overlay_alpha: 0.6
+ * /cloud_reprojection_node/register_keys/overlay_camera_topic: /odin1/image/undi...
+ * /cloud_reprojection_node/register_keys/overlay_output_topic: /odin1/overlay_image
+ * /cloud_reprojection_node/register_keys/overlay_reprojected_topic: /odin1/reprojecte...
+ * /cloud_reprojection_node/register_keys/pubintensitygray: 0
+ * /cloud_reprojection_node/register_keys/recorddata: 0
+ * /cloud_reprojection_node/register_keys/relocalization_map_abs_path: 
+ * /cloud_reprojection_node/register_keys/resetalgo: 0
+ * /cloud_reprojection_node/register_keys/save_log: 0
+ * /cloud_reprojection_node/register_keys/send_odom_baselink_tf: 1
+ * /cloud_reprojection_node/register_keys/sendcloudrender: 1
+ * /cloud_reprojection_node/register_keys/sendcloudslam: 1
+ * /cloud_reprojection_node/register_keys/senddepth: 0
+ * /cloud_reprojection_node/register_keys/senddtof: 1
+ * /cloud_reprojection_node/register_keys/sendimagemask: 0
+ * /cloud_reprojection_node/register_keys/sendimu: 1
+ * /cloud_reprojection_node/register_keys/sendodom: 1
+ * /cloud_reprojection_node/register_keys/sendoverlay: 0
+ * /cloud_reprojection_node/register_keys/sendreprojection: 0
+ * /cloud_reprojection_node/register_keys/sendrgb: 1
+ * /cloud_reprojection_node/register_keys/sendrgbcompressed: 1
+ * /cloud_reprojection_node/register_keys/sendrgbundistort: 0
+ * /cloud_reprojection_node/register_keys/showcamerapose: 1
+ * /cloud_reprojection_node/register_keys/showpath: 1
+ * /cloud_reprojection_node/register_keys/streamctrl: 1
+ * /cloud_reprojection_node/register_keys/strict_usb3.0_check: 0
+ * /cloud_reprojection_node/register_keys/use_host_ros_time: 0
+ * /host_sdk_sample/config_file: /root/catkin_ws/s...
+ * /image_overlay_node/register_keys/cloud_raw_confidence_threshold: 35
+ * /image_overlay_node/register_keys/custom_init_pos: [0.0, 0.0, 0.0, 0...
+ * /image_overlay_node/register_keys/custom_map_mode: 1
+ * /image_overlay_node/register_keys/devstatuslog: 1
+ * /image_overlay_node/register_keys/dtof_fps: 100
+ * /image_overlay_node/register_keys/enable_imu_smooth: 0
+ * /image_overlay_node/register_keys/image_mask_abs_path: 
+ * /image_overlay_node/register_keys/imu_smooth_frequency: 400
+ * /image_overlay_node/register_keys/mapping_result_dest_dir: 
+ * /image_overlay_node/register_keys/mapping_result_file_name: 
+ * /image_overlay_node/register_keys/overlay_alpha: 0.6
+ * /image_overlay_node/register_keys/overlay_camera_topic: /odin1/image/undi...
+ * /image_overlay_node/register_keys/overlay_output_topic: /odin1/overlay_image
+ * /image_overlay_node/register_keys/overlay_reprojected_topic: /odin1/reprojecte...
+ * /image_overlay_node/register_keys/pubintensitygray: 0
+ * /image_overlay_node/register_keys/recorddata: 0
+ * /image_overlay_node/register_keys/relocalization_map_abs_path: 
+ * /image_overlay_node/register_keys/resetalgo: 0
+ * /image_overlay_node/register_keys/save_log: 0
+ * /image_overlay_node/register_keys/send_odom_baselink_tf: 1
+ * /image_overlay_node/register_keys/sendcloudrender: 1
+ * /image_overlay_node/register_keys/sendcloudslam: 1
+ * /image_overlay_node/register_keys/senddepth: 0
+ * /image_overlay_node/register_keys/senddtof: 1
+ * /image_overlay_node/register_keys/sendimagemask: 0
+ * /image_overlay_node/register_keys/sendimu: 1
+ * /image_overlay_node/register_keys/sendodom: 1
+ * /image_overlay_node/register_keys/sendoverlay: 0
+ * /image_overlay_node/register_keys/sendreprojection: 0
+ * /image_overlay_node/register_keys/sendrgb: 1
+ * /image_overlay_node/register_keys/sendrgbcompressed: 1
+ * /image_overlay_node/register_keys/sendrgbundistort: 0
+ * /image_overlay_node/register_keys/showcamerapose: 1
+ * /image_overlay_node/register_keys/showpath: 1
+ * /image_overlay_node/register_keys/streamctrl: 1
+ * /image_overlay_node/register_keys/strict_usb3.0_check: 0
+ * /image_overlay_node/register_keys/use_host_ros_time: 0
+ * /pcd2depth_node/calib_file_path: /root/catkin_ws/s...
+ * /pcd2depth_node/register_keys/cloud_raw_confidence_threshold: 35
+ * /pcd2depth_node/register_keys/custom_init_pos: [0.0, 0.0, 0.0, 0...
+ * /pcd2depth_node/register_keys/custom_map_mode: 1
+ * /pcd2depth_node/register_keys/devstatuslog: 1
+ * /pcd2depth_node/register_keys/dtof_fps: 100
+ * /pcd2depth_node/register_keys/enable_imu_smooth: 0
+ * /pcd2depth_node/register_keys/image_mask_abs_path: 
+ * /pcd2depth_node/register_keys/imu_smooth_frequency: 400
+ * /pcd2depth_node/register_keys/mapping_result_dest_dir: 
+ * /pcd2depth_node/register_keys/mapping_result_file_name: 
+ * /pcd2depth_node/register_keys/overlay_alpha: 0.6
+ * /pcd2depth_node/register_keys/overlay_camera_topic: /odin1/image/undi...
+ * /pcd2depth_node/register_keys/overlay_output_topic: /odin1/overlay_image
+ * /pcd2depth_node/register_keys/overlay_reprojected_topic: /odin1/reprojecte...
+ * /pcd2depth_node/register_keys/pubintensitygray: 0
+ * /pcd2depth_node/register_keys/recorddata: 0
+ * /pcd2depth_node/register_keys/relocalization_map_abs_path: 
+ * /pcd2depth_node/register_keys/resetalgo: 0
+ * /pcd2depth_node/register_keys/save_log: 0
+ * /pcd2depth_node/register_keys/send_odom_baselink_tf: 1
+ * /pcd2depth_node/register_keys/sendcloudrender: 1
+ * /pcd2depth_node/register_keys/sendcloudslam: 1
+ * /pcd2depth_node/register_keys/senddepth: 0
+ * /pcd2depth_node/register_keys/senddtof: 1
+ * /pcd2depth_node/register_keys/sendimagemask: 0
+ * /pcd2depth_node/register_keys/sendimu: 1
+ * /pcd2depth_node/register_keys/sendodom: 1
+ * /pcd2depth_node/register_keys/sendoverlay: 0
+ * /pcd2depth_node/register_keys/sendreprojection: 0
+ * /pcd2depth_node/register_keys/sendrgb: 1
+ * /pcd2depth_node/register_keys/sendrgbcompressed: 1
+ * /pcd2depth_node/register_keys/sendrgbundistort: 0
+ * /pcd2depth_node/register_keys/showcamerapose: 1
+ * /pcd2depth_node/register_keys/showpath: 1
+ * /pcd2depth_node/register_keys/streamctrl: 1
+ * /pcd2depth_node/register_keys/strict_usb3.0_check: 0
+ * /pcd2depth_node/register_keys/use_host_ros_time: 0
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+  /
+    cloud_reprojection_node (odin_ros_driver/cloud_reprojection_node)
+    host_sdk_sample (odin_ros_driver/host_sdk_sample)
+    image_overlay_node (odin_ros_driver/image_overlay_node)
+    pcd2depth_node (odin_ros_driver/pcd2depth_node)
+
+auto-starting new master
+[1mprocess[master]: started with pid [22103][0m
+[1mROS_MASTER_URI=http://localhost:11311[0m
+]2;/root/ugv/autorun2/vendor/odin_ros_driver/launch_ROS1/odin1_ros1.launch http://localhost:11311
+[1msetting /run_id to 8427a02a-36e7-11f1-b1a5-c0f535413ffc[0m
+[1mprocess[rosout-1]: started with pid [22122][0m
+started core service [/rosout]
+[1mprocess[host_sdk_sample-2]: started with pid [22130][0m
+[1mprocess[pcd2depth_node-3]: started with pid [22131][0m
+[1mprocess[cloud_reprojection_node-4]: started with pid [22132][0m
+[1mprocess[image_overlay_node-5]: started with pid [22133][0m
+[0m[INFO] [1776050342.074756691]: Depth image will not be published.[0m
+[0m[INFO] [1776050342.079543465]: Cloud reprojection will not be published.[0m
+[1m[pcd2depth_node-3] process has finished cleanly
+log file: /root/ugv/autorun2/logs/ros/8427a02a-36e7-11f1-b1a5-c0f535413ffc/pcd2depth_node-3*.log[0m
+[1m[cloud_reprojection_node-4] process has finished cleanly
+log file: /root/ugv/autorun2/logs/ros/8427a02a-36e7-11f1-b1a5-c0f535413ffc/cloud_reprojection_node-4*.log[0m
+[0m[INFO] [1776050342.941429147]: Command file path set to: /tmp/odin_command.txt[0m
+Loading config file: /root/ugv/autorun2/vendor/odin_ros_driver/config/control_command.yaml
+Config file content:
+register_keys:
+  # if off, allow connection even if usb connection is below usb 3.0
+  # ATTENTION: usb 3.0 is always recommended, as advance functionality like SLAM mode requires usb 3.0 for reliable map file transfer
+  strict_usb3.0_check: 0  # 0: off: 1: on;
+
+  # 0: use odin internal system time as data time stamp, typical and recommended;
+  # 1: use host ros time (upon receive) as data time stamp, only use if you specifically require this setup, not recommended for most users
+  # 2: align odin1 time to host time, timestamp is the sensor data reception time on host time axis
+  use_host_ros_time: 2
+
+  streamctrl: 1           # 0: off; 1: on
+
+  # original rgb data in jpeg format from device
+  sendrgbcompressed: 1    # 0: off; 1: on
+
+  # RGB data, decoded from original jpeg data from device, bgr8 format
+  # Processed on host device
+  sendrgb: 1              # 0: off; 1: on
+
+  # undistort rgb image processed from decoded rgb data.
+  # depends on sendrgb. related camera parameters can be found in ws/src/odin_ros_driver/config/calib.yaml
+  # Processed on host device
+  sendrgbundistort: 0    # 0: off; 1: on.
+
+  # IMU data
+  sendimu: 1
+
+  # SDK IMU smooth sending feature
+  # When enabled, SDK will send IMU data at precise intervals (default 400Hz) 
+  # using a dedicated high-priority thread to reduce jitter and timing variance
+  enable_imu_smooth: 1
+
+  # SDK IMU smooth sending frequency in Hz (only effective when enable_imu_smooth = 1)
+  imu_smooth_frequency: 400
+
+  # Odometry data
+  sendodom: 1             # 0: off; 1: on
+
+  # TF from odom to base_link. Leave it on unless you specifically need it off.
+  # ATTENTION: critical for rviz to show cloud_raw.
+  send_odom_baselink_tf: 1 # 0: off; 1: on.
+
+  # raw dtof data
+  senddtof: 1             # 0: off; 1: on
+  cloud_raw_confidence_threshold: 35 # please refer to readme for more details
+  
+  # dtof sensor frame rate. Supported values: 100 (10fps) or 145 (14.5fps)
+  # Higher frame rate provides smoother point cloud data but may increase data bandwidth
+  # Note: value is multiplied by 10 (e.g., 145 means 14.5fps)
+  dtof_fps: 100           # 100: 10fps; 145: 14.5fps
+
+  # slam cloud data
+  sendcloudslam: 1        # 0: off; 1: on
+
+  # processed with raw point cloud, rgb image, and calib.yaml from device
+  # Processed on host device
+  sendcloudrender: 1      # 0: off; 1: on
+
+  # depth completion demo, high computing resource usage. 
+  # for more information please refer to the readme file.
+  # Processed on host device
+  senddepth: 0            # 0: off; 1: on
+
+  # cloud reprojection demo, projects cloud_slam to camera image using odometry
+  # Processed on host device
+  sendreprojection: 0    # 0: off; 1: on
+
+  # image overlay settings - overlays reprojected points on camera image
+  # Processed on host device
+  sendoverlay: 0                                    # 0: off; 1: on
+  overlay_reprojected_topic: "/odin1/reprojected_image"  # reprojected image topic
+  overlay_camera_topic: "/odin1/image/undistorted"       # camera image topic (undistorted)
+  overlay_output_topic: "/odin1/overlay_image"           # output overlay image topic
+  overlay_alpha: 0.6                                     # blend alpha (0.0-1.0, higher = more reproj color)
+
+  # record rgb, odometry, and slam cloud data as proprietary olx format for further processing in MindCloud(TM) software. 
+  # save path: ws/src/odin_ros_driver/recorddata/{record_start_time}/
+  # ATTENTION: please copy the full folder for post-processing.
+  recorddata: 0           # 0: off; 1: on
+
+  # Save device runtime status info to ws/src/odin_ros_driver/log/Driver_{drvier_start_time}/Conn_{device_connection_time}/dev_status.csv
+  devstatuslog: 1         # 0: off; 1: on.
+
+  save_log: 0 # 0: off; 1: on; 
+
+  # raw dtof sensor intensity data in gray format, mostly for debug purpose.
+  pubintensitygray: 0     # 0: off; 1: on
+
+  showpath: 1
+  showcamerapose: 1
+  
+  custom_map_mode: 2
+  custom_init_pos: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  relocalization_map_abs_path: "/root/ugv/autorun2/maps/map_20260413_103254/map_20260413_103254.bin"
+
+  # To get the mapping result file, please use the set_param.sh script provided: "./set_param.sh save_map 1"
+  mapping_result_dest_dir: ""
+  mapping_result_file_name: ""
+
+  # Image mask transfer settings
+  sendimagemask: 0        # 0: off; 1: on - transfer image mask to device on startup
+  image_mask_abs_path: "" # absolute path to the image mask file (e.g., /path/to/mask.png(1600x1296 resolution)
+
+  # Algorithm reset settings
+  resetalgo: 0
+
+--- End of file ---
+Found 37 keys in config
+Loaded key: strict_usb3.0_check = 0
+Loaded key: use_host_ros_time = 2
+Loaded key: streamctrl = 1
+Loaded key: sendrgbcompressed = 1
+Loaded key: sendrgb = 1
+Loaded key: sendrgbundistort = 0
+Loaded key: sendimu = 1
+Loaded key: enable_imu_smooth = 1
+Loaded key: imu_smooth_frequency = 400
+Loaded key: sendodom = 1
+Loaded key: send_odom_baselink_tf = 1
+Loaded key: senddtof = 1
+Loaded key: cloud_raw_confidence_threshold = 35
+Loaded key: dtof_fps = 100
+Loaded key: sendcloudslam = 1
+Loaded key: sendcloudrender = 1
+Loaded key: senddepth = 0
+Loaded key: sendreprojection = 0
+Loaded key: sendoverlay = 0
+Failed to parse key overlay_reprojected_topic: yaml-cpp: error at line 71, column 30: bad conversion
+Failed to parse key overlay_camera_topic: yaml-cpp: error at line 72, column 25: bad conversion
+Failed to parse key overlay_output_topic: yaml-cpp: error at line 73, column 25: bad conversion
+Failed to parse key overlay_alpha: yaml-cpp: error at line 74, column 18: bad conversion
+Loaded key: recorddata = 0
+Loaded key: devstatuslog = 1
+Loaded key: save_log = 0
+Loaded key: pubintensitygray = 0
+Loaded key: showpath = 1
+Loaded key: showcamerapose = 1
+Loaded custom parameter (int): map_mode = 2
+Loaded custom parameter (float array): init_pos = [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 1.0000]
+Loaded key: relocalization_map_abs_path = /root/ugv/autorun2/maps/map_20260413_103254/map_20260413_103254.bin
+Loaded key: mapping_result_dest_dir = 
+Loaded key: mapping_result_file_name = 
+Loaded key: sendimagemask = 0
+Loaded key: image_mask_abs_path = 
+Loaded key: resetalgo = 0
+Configuration Keys:
+  cloud_raw_confidence_threshold: 35
+  devstatuslog: 1
+  dtof_fps: 100
+  enable_imu_smooth: 1
+  imu_smooth_frequency: 400
+  pubintensitygray: 0
+  recorddata: 0
+  resetalgo: 0
+  save_log: 0
+  send_odom_baselink_tf: 1
+  sendcloudrender: 1
+  sendcloudslam: 1
+  senddepth: 0
+  senddtof: 1
+  sendimagemask: 0
+  sendimu: 1
+  sendodom: 1
+  sendoverlay: 0
+  sendreprojection: 0
+  sendrgb: 1
+  sendrgbcompressed: 1
+  sendrgbundistort: 0
+  showcamerapose: 1
+  showpath: 1
+  streamctrl: 1
+  strict_usb3.0_check: 0
+  use_host_ros_time: 2
+  image_mask_abs_path: 
+  mapping_result_dest_dir: 
+  mapping_result_file_name: 
+  relocalization_map_abs_path: /root/ugv/autorun2/maps/map_20260413_103254/map_20260413_103254.bin
+Custom Parameters:
+  init_pos: (size=28 bytes) = [0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 0.0000, 1.0000]
+  map_mode: (size=4 bytes) = 2
+can't get debug descriptor: Resource temporarily unavailable
+custom_map_mode = 2
+[1;34m[2026:04:13:11:19:02][DEBUG][logger.cpp:log_config:29]: init loglevel 3.
+[0m[1;34m[2026:04:13:11:19:02][DEBUG][lib_usb.cpp:xfer_init:267]: registerd hotplug_callback for device 2207:0019 on ARRIVED and LEFT
+[0m[1;32m[2026:04:13:11:19:02][INFO][api.cpp:lidar_system_init:902]: Publisher threads started (main + dedicated IMU)
+[0m[1;32m[2026:04:13:11:19:02][INFO][api.cpp:lidar_system_init:907]: IMU smooth sender disabled by default (call lidar_enable_imu_smooth_sending(1) to enable)
+[0m[1;32m[2026:04:13:11:19:02][INFO][api.cpp:lidar_enable_imu_smooth_sending:1934]: [IMU Smooth] Smooth sending enabled
+[0m[1;32m[2026:04:13:11:19:02][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 400 Hz (interval: 2500 us)
+[0m[1;32m[2026:04:13:11:19:02][INFO][api.cpp:setup_realtime_thread:326]: [IMU RT] Thread scheduling: SCHED_FIFO, priority: 70
+[0m[1;32m[2026:04:13:11:19:02][INFO][lib_usb.cpp:event_monitor_routine:125]: enter event monitor.
+[0m[1;32m[2026:04:13:11:19:02][INFO][lib_usb.cpp:event_monitor_routine:131]: check if devcie 2207:0019 already attached.
+[0m[1;32m[2026:04:13:11:19:02][INFO][api.cpp:setup_realtime_thread:317]: [IMU RT] CPU affinity set to core 1
+[0m[1;32m[2026:04:13:11:19:02][INFO][api.cpp:setup_realtime_thread:326]: [IMU RT] Thread scheduling: SCHED_FIFO, priority: 80
+[0m[1;32m[2026:04:13:11:19:02][INFO][api.cpp:imu_smooth_sender_routine:368]: [IMU RT] Real-time scheduling enabled for IMU sender
+[0m[0m[INFO] [1776050342.973752996]: Enabling SDK IMU smooth sending at 400 Hz[0m
+[1;34m[2026:04:13:11:19:02][DEBUG][lib_usb.cpp:enumerate_usb_status:564]: find usb device 2207:0019 attach.
+[0m[1;34m[2026:04:13:11:19:02][DEBUG][lib_usb.cpp:open_device:612]: device 2207:0019 configuration: 1
+[0m[1;34m[2026:04:13:11:19:02][DEBUG][protocol.cpp:dxfer_evt_cb:140]: [dxfer_evt_cb] device usb connect.
+[0m[1;34m[2026:04:13:11:19:02][DEBUG][protocol.cpp:dxfer_evt_cb:145]: [dxfer_evt_cb] send CMD_CODE_SENDER_ATTACH to cmd_data_deal.
+[0m[1;34m[2026:04:13:11:19:02][DEBUG][api.cpp:cmd_data_deal:640]: device attach.
+[0m[1;32m[2026:04:13:11:19:02][INFO][lib_usb.cpp:event_monitor_routine:143]: start listening usb event. further connection should be handled by hotplug_callback.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][api.cpp:cmd_data_deal:652]: device soft attach.
+[0m[0m[INFO] [1776050343.002606180]: Hardware connected, starting software connection...[0m
+[0m[INFO] [1776050343.026825421]: Detected USB version: 3.2[0m
+[0m[INFO] [1776050343.026959878]: Strict USB3.0 check disabled[0m
+config_dir/root/ugv/autorun2/vendor/odin_ros_driver/config
+[0m[INFO] [1776050343.027472913]: Calibration files will be saved to: /root/ugv/autorun2/vendor/odin_ros_driver/config[0m
+[0m[INFO] [1776050343.296709698]: ros_driver_version:0.10.0, recommended_firmware_version:0.10.0[0m
+[0m[INFO] [1776050343.296841821]: get version success.[0m
+[0m[INFO] [1776050343.296887321]: kernel_version: V4.10.0[0m
+[0m[INFO] [1776050343.296925237]: mcu_version: V1.5.2[0m
+[0m[INFO] [1776050343.296962570]: soc_version: V0.11.1[0m
+[0m[INFO] [1776050343.297027027]: Daemon_proc_version: V0.6.0[0m
+[0m[INFO] [1776050343.297063194]: slam_version: V0.11.3[0m
+[0m[INFO] [1776050343.297099652]: Encrypted device log disabled via configuration[0m
+[0m[INFO] [1776050343.297144568]: Device state: stream stopped, resume streaming[0m
+[0m[INFO] [1776050343.297221275]: Skipping calibration retrieval for current device state[0m
+=== Camera Calibration Parameters ===
+Intrinsics:
+  fx: 732.6, fy: 732.442, cx: 826.203, cy: 669.446
+Distortion: k2=-0.00104734, k3=-0.0180375
+Extrinsics:
+  Translation: [0.02849, -0.00142, -0.00664]
+  Rotation (euler angles):   89.5823 0.0710465   89.8567°
+[0m[INFO] [1776050343.299222959]: Point cloud renderer initialized[0m
+[0m[INFO] [1776050343.304082940]: DTOF sensor frame rate set to 10.0 fps[0m
+[1;34m[2026:04:13:11:19:03][DEBUG][api.cpp:lidar_set_mode:1155]: set device mode success....
+[0mSetting custom parameter: init_pos (size=28 bytes)
+[1;32m[2026:04:13:11:19:03][INFO][api.cpp:lidar_set_custom_parameter:1731]: set custom parameter success: init_pos (length: 28)
+[0mSuccessfully set custom parameter init_pos
+Setting custom parameter: map_mode (size=4 bytes)
+[1;32m[2026:04:13:11:19:03][INFO][api.cpp:lidar_set_custom_parameter:1731]: set custom parameter success: map_mode (length: 4)
+[0mSuccessfully set custom parameter map_mode
+[0m[INFO] [1776050343.318664926]: Custom map mode: 2[0m
+[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:927]: file size bytes: 36801129.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:939]: file md5: 61f80246b2bb7c5e53cfbb3287dfa3f4.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:952]: base name: map_merged.bin, device path: /userdata/common/slamrunlog/.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:987]: start cmd sent with md5: 61f80246b2bb7c5e53cfbb3287dfa3f4. waiting for remote to prepare & reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:992]: file start success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:03][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1005]: read 3145728 bytes.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 3145728. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1005]: read 2198121 bytes.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1023]: file chunk sent with size 2198121. waiting for remote to reply.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1029]: file chunk transfer success.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1060]: file end cmd sent. waiting for reply.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1065]: file end success.
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][protocol.cpp:send_file_handler:1073]: file transfer success.
+[0m[0m[INFO] [1776050344.282506135]: Relocalization map set successfully[0m
+[1;34m[2026:04:13:11:19:04][DEBUG][api.cpp:lidar_start_stream:1196]: dtof_subframe_odr: 328500
+[0m[1;34m[2026:04:13:11:19:04][DEBUG][api.cpp:lidar_start_stream:1199]: start stream mode success....
+[0m[0m[INFO] [1776050344.324189742]: IMU dedicated thread created[0m
+[0m[INFO] [1776050344.324508530]: IMU dedicated thread started (priority: 70)[0m
+[0m[INFO] [1776050344.325112273]: Command interface ready. Use: echo 'set save_map 1' > /tmp/odin_command.txt[0m
+Tcl:   0.0025       -1  0.00124  0.02849
+ 0.00729 -0.00122 -0.99997 -0.00142
+ 0.99997  0.00251  0.00729 -0.00664
+       0        0        0        1
+[0m[INFO] [1776050344.327941404]: Software connection successful in 1 seconds[0m
+[0m[INFO] [1776050344.328052528]: Device ready and streams activated[0m
+[1;32m[2026:04:13:11:19:04][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;33m[2026:04:13:11:19:04][WARN][api.cpp:cmd_data_deal:602]: [IMU] Buffer overflow, dropping oldest data (size: 100)
+[0m[1;32m[2026:04:13:11:19:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=400, interval=2456 us (target=2512 us), buffer=98
+[0m[1;32m[2026:04:13:11:19:05][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 585 Hz (interval: 1709 us)
+[0m[1;32m[2026:04:13:11:19:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=800, interval=2440 us (target=1709 us), buffer=97
+[0m[1;32m[2026:04:13:11:19:07][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:19:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=1200, interval=2503 us (target=2512 us), buffer=96
+[0m[1;32m[2026:04:13:11:19:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=1600, interval=2446 us (target=2512 us), buffer=95
+[0m[1;32m[2026:04:13:11:19:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=2000, interval=2501 us (target=2512 us), buffer=94
+[0m[1;32m[2026:04:13:11:19:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=2400, interval=2586 us (target=2512 us), buffer=92
+[0m[1;32m[2026:04:13:11:19:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=2800, interval=2477 us (target=2512 us), buffer=91
+[0m[1;32m[2026:04:13:11:19:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=3200, interval=2498 us (target=2512 us), buffer=91
+[0m[0m[INFO] [1776050353.330912460]: relocalization success![0m
+[1;32m[2026:04:13:11:19:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=3600, interval=2494 us (target=2512 us), buffer=89
+[0m[1;32m[2026:04:13:11:19:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=4000, interval=2526 us (target=2512 us), buffer=88
+[0m[1;32m[2026:04:13:11:19:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=4400, interval=2439 us (target=2512 us), buffer=80
+[0m[1;32m[2026:04:13:11:19:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=4800, interval=2492 us (target=2512 us), buffer=86
+[0m[1;32m[2026:04:13:11:19:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=5200, interval=2511 us (target=2512 us), buffer=85
+[0m[1;32m[2026:04:13:11:19:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=5600, interval=2497 us (target=2512 us), buffer=84
+[0m[1;32m[2026:04:13:11:19:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=6000, interval=2498 us (target=2512 us), buffer=83
+[0m[1;32m[2026:04:13:11:19:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=6400, interval=2454 us (target=2512 us), buffer=82
+[0m[1;32m[2026:04:13:11:19:20][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:19:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=6800, interval=2435 us (target=2506 us), buffer=81
+[0m[1;32m[2026:04:13:11:19:22][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:19:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=7200, interval=2492 us (target=2512 us), buffer=80
+[0m[1;32m[2026:04:13:11:19:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=7600, interval=2498 us (target=2512 us), buffer=79
+[0m[1;32m[2026:04:13:11:19:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=8000, interval=2498 us (target=2512 us), buffer=78
+[0m[1;32m[2026:04:13:11:19:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=8400, interval=2494 us (target=2512 us), buffer=77
+[0m[1;32m[2026:04:13:11:19:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=8800, interval=2507 us (target=2512 us), buffer=76
+[0m[1;32m[2026:04:13:11:19:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=9200, interval=2499 us (target=2512 us), buffer=75
+[0m[1;32m[2026:04:13:11:19:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=9600, interval=2478 us (target=2512 us), buffer=74
+[0m[1;32m[2026:04:13:11:19:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=10000, interval=2500 us (target=2512 us), buffer=73
+[0m[1;32m[2026:04:13:11:19:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=10400, interval=2482 us (target=2512 us), buffer=72
+[0m[1;32m[2026:04:13:11:19:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=10800, interval=2505 us (target=2512 us), buffer=70
+[0m[1;32m[2026:04:13:11:19:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=11200, interval=2510 us (target=2512 us), buffer=69
+[0m[1;32m[2026:04:13:11:19:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=11600, interval=2443 us (target=2512 us), buffer=68
+[0m[1;32m[2026:04:13:11:19:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=12000, interval=2505 us (target=2512 us), buffer=67
+[0m[1;32m[2026:04:13:11:19:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=12400, interval=2521 us (target=2512 us), buffer=66
+[0m[1;32m[2026:04:13:11:19:36][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 396 Hz (interval: 2525 us)
+[0m[1;32m[2026:04:13:11:19:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=12800, interval=2498 us (target=2525 us), buffer=65
+[0m[1;32m[2026:04:13:11:19:37][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 401 Hz (interval: 2493 us)
+[0m[1;32m[2026:04:13:11:19:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=13200, interval=2486 us (target=2493 us), buffer=64
+[0m[1;32m[2026:04:13:11:19:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=13600, interval=2498 us (target=2493 us), buffer=63
+[0m[1;32m[2026:04:13:11:19:39][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:19:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=14000, interval=2497 us (target=2512 us), buffer=62
+[0m[1;32m[2026:04:13:11:19:40][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:19:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=14400, interval=2492 us (target=2506 us), buffer=61
+[0m[1;32m[2026:04:13:11:19:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=14800, interval=2499 us (target=2506 us), buffer=60
+[0m[1;32m[2026:04:13:11:19:42][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:19:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=15200, interval=2515 us (target=2512 us), buffer=59
+[0m[1;32m[2026:04:13:11:19:43][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:19:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=15600, interval=2494 us (target=2506 us), buffer=58
+[0m[1;32m[2026:04:13:11:19:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=16000, interval=2492 us (target=2506 us), buffer=57
+[0m[1;32m[2026:04:13:11:19:45][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:19:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=16400, interval=2499 us (target=2512 us), buffer=56
+[0m[1;32m[2026:04:13:11:19:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=16800, interval=2500 us (target=2512 us), buffer=54
+[0m[1;32m[2026:04:13:11:19:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=17200, interval=2487 us (target=2512 us), buffer=54
+[0m[1;32m[2026:04:13:11:19:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:19:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=17600, interval=2491 us (target=2506 us), buffer=53
+[0m[1;32m[2026:04:13:11:19:49][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:19:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=18000, interval=2477 us (target=2512 us), buffer=51
+[0m[1;32m[2026:04:13:11:19:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=18400, interval=2491 us (target=2512 us), buffer=51
+[0m[1;32m[2026:04:13:11:19:51][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:19:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=18800, interval=2495 us (target=2506 us), buffer=50
+[0m[1;32m[2026:04:13:11:19:52][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:19:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=19200, interval=2492 us (target=2512 us), buffer=49
+[0m[1;32m[2026:04:13:11:19:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=19600, interval=2500 us (target=2512 us), buffer=47
+[0m[1;32m[2026:04:13:11:19:54][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:19:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=20000, interval=2463 us (target=2506 us), buffer=46
+[0m[1;32m[2026:04:13:11:19:55][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:19:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=20400, interval=2540 us (target=2512 us), buffer=45
+[0m[1;32m[2026:04:13:11:19:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=20800, interval=2542 us (target=2512 us), buffer=44
+[0m[1;32m[2026:04:13:11:19:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=21200, interval=2487 us (target=2512 us), buffer=43
+[0m[1;32m[2026:04:13:11:19:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=21600, interval=2500 us (target=2512 us), buffer=42
+[0m[1;32m[2026:04:13:11:19:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=22000, interval=2499 us (target=2512 us), buffer=41
+[0m[1;32m[2026:04:13:11:20:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=22400, interval=2489 us (target=2512 us), buffer=38
+[0m[1;32m[2026:04:13:11:20:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=22800, interval=2510 us (target=2512 us), buffer=38
+[0m[1;32m[2026:04:13:11:20:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=23200, interval=2499 us (target=2512 us), buffer=38
+[0m[1;32m[2026:04:13:11:20:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=23600, interval=2501 us (target=2512 us), buffer=37
+[0m[1;32m[2026:04:13:11:20:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=24000, interval=2473 us (target=2512 us), buffer=36
+[0m[1;32m[2026:04:13:11:20:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=24400, interval=2587 us (target=2512 us), buffer=34
+[0m[1;32m[2026:04:13:11:20:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=24800, interval=2462 us (target=2512 us), buffer=34
+[0m[1;33m[2026:04:13:11:20:07][WARN][api.cpp:imu_smooth_sender_routine:413]: [IMU RT] Too far behind (7021 us), resetting timing
+[0m[1;32m[2026:04:13:11:20:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=25200, interval=2493 us (target=2512 us), buffer=35
+[0m[1;32m[2026:04:13:11:20:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=25600, interval=2512 us (target=2512 us), buffer=33
+[0m[1;32m[2026:04:13:11:20:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=26000, interval=2501 us (target=2512 us), buffer=33
+[0m[1;32m[2026:04:13:11:20:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=26400, interval=2488 us (target=2512 us), buffer=32
+[0m[1;32m[2026:04:13:11:20:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=26800, interval=2479 us (target=2512 us), buffer=31
+[0m[1;32m[2026:04:13:11:20:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=27200, interval=2516 us (target=2512 us), buffer=30
+[0m[1;32m[2026:04:13:11:20:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=27600, interval=2501 us (target=2512 us), buffer=29
+[0m[1;32m[2026:04:13:11:20:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=28000, interval=2522 us (target=2512 us), buffer=28
+[0m[1;32m[2026:04:13:11:20:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=28400, interval=2500 us (target=2512 us), buffer=27
+[0m[1;32m[2026:04:13:11:20:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=28800, interval=2501 us (target=2512 us), buffer=26
+[0m[1;32m[2026:04:13:11:20:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=29200, interval=2501 us (target=2512 us), buffer=25
+[0m[1;32m[2026:04:13:11:20:18][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 395 Hz (interval: 2531 us)
+[0m[1;32m[2026:04:13:11:20:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=29600, interval=2486 us (target=2531 us), buffer=23
+[0m[1;32m[2026:04:13:11:20:19][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 402 Hz (interval: 2487 us)
+[0m[1;32m[2026:04:13:11:20:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=30000, interval=2500 us (target=2487 us), buffer=23
+[0m[1;32m[2026:04:13:11:20:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=30400, interval=2500 us (target=2487 us), buffer=22
+[0m[1;32m[2026:04:13:11:20:21][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:20:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=30800, interval=2500 us (target=2506 us), buffer=21
+[0m[1;32m[2026:04:13:11:20:22][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:20:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=31200, interval=2471 us (target=2512 us), buffer=20
+[0m[1;32m[2026:04:13:11:20:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=31600, interval=2477 us (target=2512 us), buffer=19
+[0m[1;32m[2026:04:13:11:20:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=32000, interval=2497 us (target=2512 us), buffer=18
+[0m[1;32m[2026:04:13:11:20:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=32400, interval=2497 us (target=2512 us), buffer=17
+[0m[1;32m[2026:04:13:11:20:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=32800, interval=2491 us (target=2512 us), buffer=15
+[0m[1;32m[2026:04:13:11:20:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=33200, interval=2501 us (target=2512 us), buffer=15
+[0m[1;32m[2026:04:13:11:20:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=33600, interval=2511 us (target=2512 us), buffer=13
+[0m[1;32m[2026:04:13:11:20:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=34000, interval=2494 us (target=2512 us), buffer=12
+[0m[1;32m[2026:04:13:11:20:30][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:20:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=34400, interval=2498 us (target=2506 us), buffer=11
+[0m[1;32m[2026:04:13:11:20:31][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:20:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=34800, interval=2494 us (target=2512 us), buffer=10
+[0m[1;32m[2026:04:13:11:20:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=35200, interval=2494 us (target=2512 us), buffer=8
+[0m[1;32m[2026:04:13:11:20:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=35600, interval=2484 us (target=2512 us), buffer=8
+[0m[1;32m[2026:04:13:11:20:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=36000, interval=2499 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:20:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=36400, interval=2512 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:20:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=36800, interval=2496 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:20:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=37200, interval=2500 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:20:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=37600, interval=2410 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:20:39][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 397 Hz (interval: 2518 us)
+[0m[1;32m[2026:04:13:11:20:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=38000, interval=144 us (target=2518 us), buffer=0
+[0m[1;32m[2026:04:13:11:20:40][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 400 Hz (interval: 2500 us)
+[0m[1;32m[2026:04:13:11:20:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=38400, interval=96 us (target=2500 us), buffer=0
+[0m[1;32m[2026:04:13:11:20:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=38800, interval=2685 us (target=2500 us), buffer=0
+[0m[1;32m[2026:04:13:11:20:42][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:20:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=39200, interval=2476 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:20:43][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:20:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=39600, interval=2497 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:20:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=40000, interval=2495 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:20:45][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:20:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=40400, interval=2532 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:20:46][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:20:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=40800, interval=2351 us (target=2506 us), buffer=13
+[0m[1;32m[2026:04:13:11:20:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=41200, interval=2559 us (target=2506 us), buffer=11
+[0m[1;32m[2026:04:13:11:20:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:20:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=41600, interval=2530 us (target=2512 us), buffer=11
+[0m[1;32m[2026:04:13:11:20:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=42000, interval=2505 us (target=2512 us), buffer=10
+[0m[1;32m[2026:04:13:11:20:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=42400, interval=2502 us (target=2512 us), buffer=9
+[0m[1;32m[2026:04:13:11:20:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=42800, interval=2536 us (target=2512 us), buffer=8
+[0m[1;32m[2026:04:13:11:20:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=43200, interval=2498 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:20:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=43600, interval=2503 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:20:54][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 397 Hz (interval: 2518 us)
+[0m[1;32m[2026:04:13:11:20:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=44000, interval=2445 us (target=2518 us), buffer=4
+[0m[1;32m[2026:04:13:11:20:55][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 400 Hz (interval: 2500 us)
+[0m[1;32m[2026:04:13:11:20:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=44400, interval=2501 us (target=2500 us), buffer=2
+[0m[1;32m[2026:04:13:11:20:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=44800, interval=2446 us (target=2500 us), buffer=0
+[0m[1;32m[2026:04:13:11:20:57][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:20:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=45200, interval=2433 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:20:58][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 395 Hz (interval: 2531 us)
+[0m[1;32m[2026:04:13:11:20:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=45600, interval=2497 us (target=2531 us), buffer=6
+[0m[1;32m[2026:04:13:11:20:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=46000, interval=2496 us (target=2531 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:00][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=46400, interval=2488 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:21:01][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:21:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=46800, interval=2544 us (target=2506 us), buffer=7
+[0m[1;32m[2026:04:13:11:21:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=47200, interval=2499 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:21:03][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=47600, interval=2491 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:21:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=48000, interval=2502 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:21:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=48400, interval=2588 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=48800, interval=2370 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=49200, interval=2526 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=49600, interval=2500 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:21:09][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:21:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=50000, interval=2472 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:21:10][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=50400, interval=2501 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:21:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=50800, interval=2492 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:21:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=51200, interval=2455 us (target=2512 us), buffer=0
+[0m[1;33m[2026:04:13:11:21:13][WARN][api.cpp:imu_smooth_sender_routine:413]: [IMU RT] Too far behind (5639 us), resetting timing
+[0m[1;32m[2026:04:13:11:21:13][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 394 Hz (interval: 2538 us)
+[0m[1;32m[2026:04:13:11:21:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=51600, interval=2516 us (target=2538 us), buffer=5
+[0m[1;32m[2026:04:13:11:21:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=52000, interval=2446 us (target=2538 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:15][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=52400, interval=2500 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:21:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=52800, interval=2496 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=53200, interval=2497 us (target=2512 us), buffer=9
+[0m[1;32m[2026:04:13:11:21:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=53600, interval=2498 us (target=2512 us), buffer=8
+[0m[1;32m[2026:04:13:11:21:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=54000, interval=2500 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:21:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=54400, interval=2500 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:21:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=54800, interval=2424 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=55200, interval=2441 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:21:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=55600, interval=2501 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:21:24][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:21:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=56000, interval=2558 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:21:25][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=56400, interval=2508 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=56800, interval=2482 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:27][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:21:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=57200, interval=2508 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:21:28][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=57600, interval=2467 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:21:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=58000, interval=2499 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:30][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:21:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=58400, interval=2554 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:21:31][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=58800, interval=2497 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=59200, interval=2514 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=59600, interval=2671 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:34][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:21:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=60000, interval=3693 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=60400, interval=2498 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:21:36][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=60800, interval=2499 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=61200, interval=2297 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=61600, interval=2496 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:21:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=62000, interval=2502 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:21:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=62400, interval=2468 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=62800, interval=2498 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=63200, interval=2521 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:21:43][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:21:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=63600, interval=2501 us (target=2506 us), buffer=10
+[0m[1;32m[2026:04:13:11:21:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=64000, interval=2501 us (target=2506 us), buffer=8
+[0m[1;32m[2026:04:13:11:21:45][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=64400, interval=2500 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:21:46][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:21:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=64800, interval=2526 us (target=2506 us), buffer=9
+[0m[1;32m[2026:04:13:11:21:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=65200, interval=2496 us (target=2506 us), buffer=7
+[0m[1;32m[2026:04:13:11:21:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=65600, interval=2393 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:21:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=66000, interval=2497 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:21:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=66400, interval=2513 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:21:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=66800, interval=2499 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:21:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=67200, interval=570 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:21:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=67600, interval=2442 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:21:54][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 406 Hz (interval: 2463 us)
+[0m[1;32m[2026:04:13:11:21:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=68000, interval=2506 us (target=2463 us), buffer=1
+[0m[1;32m[2026:04:13:11:21:55][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:21:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=68400, interval=2594 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=68800, interval=91 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:57][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 396 Hz (interval: 2525 us)
+[0m[1;32m[2026:04:13:11:21:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=69200, interval=2504 us (target=2525 us), buffer=4
+[0m[1;32m[2026:04:13:11:21:58][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 401 Hz (interval: 2493 us)
+[0m[1;32m[2026:04:13:11:21:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=69600, interval=2643 us (target=2493 us), buffer=0
+[0m[1;32m[2026:04:13:11:21:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=70000, interval=2449 us (target=2493 us), buffer=8
+[0m[1;32m[2026:04:13:11:22:00][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=70400, interval=2517 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:22:01][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:22:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=70800, interval=2497 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:22:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=71200, interval=2485 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:22:03][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=71600, interval=2525 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=72000, interval=2422 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:22:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=72400, interval=2428 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=72800, interval=2384 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=73200, interval=4742 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=73600, interval=2285 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=74000, interval=2384 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=74400, interval=1951 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:22:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=74800, interval=2499 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:22:12][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 394 Hz (interval: 2538 us)
+[0m[1;32m[2026:04:13:11:22:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=75200, interval=2489 us (target=2538 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:13][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 403 Hz (interval: 2481 us)
+[0m[1;32m[2026:04:13:11:22:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=75600, interval=144 us (target=2481 us), buffer=1
+[0m[1;32m[2026:04:13:11:22:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=76000, interval=2424 us (target=2481 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:15][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 394 Hz (interval: 2538 us)
+[0m[1;32m[2026:04:13:11:22:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=76400, interval=2649 us (target=2538 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:16][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 403 Hz (interval: 2481 us)
+[0m[1;32m[2026:04:13:11:22:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=76800, interval=2499 us (target=2481 us), buffer=3
+[0m[1;32m[2026:04:13:11:22:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=77200, interval=8108 us (target=2481 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:18][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 394 Hz (interval: 2538 us)
+[0m[1;32m[2026:04:13:11:22:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=77600, interval=2570 us (target=2538 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:19][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 403 Hz (interval: 2481 us)
+[0m[1;32m[2026:04:13:11:22:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=78000, interval=2647 us (target=2481 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=78400, interval=2496 us (target=2481 us), buffer=3
+[0m[1;32m[2026:04:13:11:22:21][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=78800, interval=2617 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:22][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:22:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=79200, interval=3002 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=79600, interval=2499 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:22:24][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=80000, interval=2535 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=80400, interval=2666 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=80800, interval=2610 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=81200, interval=2655 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=81600, interval=1680 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=82000, interval=2435 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=82400, interval=2404 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:31][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:22:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=82800, interval=2506 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:22:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=83200, interval=2460 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:33][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=83600, interval=2720 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:34][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:22:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=84000, interval=2466 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=84400, interval=2495 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:22:36][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 393 Hz (interval: 2544 us)
+[0m[1;32m[2026:04:13:11:22:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=84800, interval=2409 us (target=2544 us), buffer=3
+[0m[1;32m[2026:04:13:11:22:37][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 404 Hz (interval: 2475 us)
+[0m[1;32m[2026:04:13:11:22:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=85200, interval=1727 us (target=2475 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=85600, interval=2502 us (target=2475 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:39][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=86000, interval=2493 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:22:40][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:22:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=86400, interval=2495 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:22:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=86800, interval=2500 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:22:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=87200, interval=2497 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:43][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=87600, interval=2904 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=88000, interval=2494 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:22:45][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:22:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=88400, interval=2506 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:46][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=88800, interval=1574 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=89200, interval=2463 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:22:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=89600, interval=2458 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:49][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:22:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=90000, interval=2450 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=90400, interval=2577 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=90800, interval=2494 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=91200, interval=2510 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:22:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=91600, interval=2494 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:22:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=92000, interval=2498 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:22:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=92400, interval=2496 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:22:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=92800, interval=2512 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:22:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=93200, interval=2356 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:22:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=93600, interval=1422 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=94000, interval=2571 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=94400, interval=2504 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:23:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=94800, interval=2519 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=95200, interval=2516 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:23:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=95600, interval=2511 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:04][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=96000, interval=2575 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:23:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=96400, interval=2437 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:23:06][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=96800, interval=2558 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:07][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=97200, interval=2494 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:23:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=97600, interval=2209 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:09][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=98000, interval=2450 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:23:10][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=98400, interval=2498 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:23:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=98800, interval=2743 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:12][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=99200, interval=2543 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=99600, interval=2506 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=100000, interval=2455 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:23:15][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=100400, interval=2442 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:23:16][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=100800, interval=2585 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=101200, interval=2450 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:23:18][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=101600, interval=2450 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:23:19][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=102000, interval=2493 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:23:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=102400, interval=2502 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:23:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=102800, interval=2587 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:23:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=103200, interval=2500 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:23:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=103600, interval=2464 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=104000, interval=2546 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:25][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=104400, interval=2534 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=104800, interval=2510 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:23:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=105200, interval=238 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:28][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=105600, interval=2501 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:23:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=106000, interval=2435 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=106400, interval=2412 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=106800, interval=2515 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:23:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=107200, interval=8121 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=107600, interval=2497 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:23:34][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=108000, interval=2500 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:23:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=108400, interval=2517 us (target=2506 us), buffer=12
+[0m[1;32m[2026:04:13:11:23:36][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=108800, interval=2428 us (target=2512 us), buffer=11
+[0m[1;32m[2026:04:13:11:23:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=109200, interval=2462 us (target=2512 us), buffer=9
+[0m[1;32m[2026:04:13:11:23:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=109600, interval=2501 us (target=2512 us), buffer=8
+[0m[1;32m[2026:04:13:11:23:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=110000, interval=2509 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:23:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=110400, interval=2445 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:23:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=110800, interval=2441 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:23:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=111200, interval=2687 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=111600, interval=2498 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:23:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=112000, interval=2495 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:45][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 400 Hz (interval: 2500 us)
+[0m[1;32m[2026:04:13:11:23:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=112400, interval=1937 us (target=2500 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:46][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=112800, interval=2498 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:23:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=113200, interval=2503 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:23:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=113600, interval=2576 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:23:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=114000, interval=2512 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:23:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=114400, interval=2509 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:23:51][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:23:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=114800, interval=2494 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:23:52][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:23:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=115200, interval=205 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:23:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=115600, interval=2520 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=116000, interval=2435 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=116400, interval=2226 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:23:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=116800, interval=2580 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:23:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=117200, interval=2497 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:23:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=117600, interval=2513 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:24:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=118000, interval=2499 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:24:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=118400, interval=2441 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:24:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=118800, interval=2503 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:24:03][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:24:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=119200, interval=2561 us (target=2506 us), buffer=7
+[0m[1;32m[2026:04:13:11:24:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=119600, interval=2499 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:04][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=120000, interval=2498 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:06][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 395 Hz (interval: 2531 us)
+[0m[1;32m[2026:04:13:11:24:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=120400, interval=2520 us (target=2531 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=120800, interval=2463 us (target=2531 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:07][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 402 Hz (interval: 2487 us)
+[0m[1;32m[2026:04:13:11:24:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=121200, interval=2363 us (target=2487 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:09][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=121600, interval=2499 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=122000, interval=2426 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=122400, interval=2495 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=122800, interval=2344 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=123200, interval=2508 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=123600, interval=2449 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:24:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=124000, interval=2527 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:24:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=124400, interval=2500 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:24:16][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:24:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=124800, interval=2498 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=125200, interval=2547 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=125600, interval=2502 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:19][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=126000, interval=2413 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:24:21][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 397 Hz (interval: 2518 us)
+[0m[1;32m[2026:04:13:11:24:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=126400, interval=2494 us (target=2518 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=126800, interval=2507 us (target=2518 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:22][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 400 Hz (interval: 2500 us)
+[0m[1;32m[2026:04:13:11:24:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=127200, interval=2458 us (target=2500 us), buffer=5
+[0m[1;32m[2026:04:13:11:24:24][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:24:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=127600, interval=2446 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=128000, interval=2511 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:25][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=128400, interval=2547 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=128800, interval=2498 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=129200, interval=2500 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:28][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:24:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=129600, interval=2494 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:30][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=130000, interval=2596 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=130400, interval=2509 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:24:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=130800, interval=2491 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:24:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=131200, interval=2500 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=131600, interval=4037 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=132000, interval=2519 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:36][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 389 Hz (interval: 2570 us)
+[0m[1;32m[2026:04:13:11:24:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=132400, interval=2523 us (target=2570 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=132800, interval=2336 us (target=2570 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:37][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 408 Hz (interval: 2450 us)
+[0m[1;32m[2026:04:13:11:24:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=133200, interval=2469 us (target=2450 us), buffer=5
+[0m[1;32m[2026:04:13:11:24:39][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=133600, interval=2496 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=134000, interval=2481 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:40][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:24:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=134400, interval=142 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:42][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=134800, interval=2508 us (target=2512 us), buffer=8
+[0m[1;32m[2026:04:13:11:24:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=135200, interval=2496 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:24:43][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:24:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=135600, interval=2501 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:24:45][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=136000, interval=2487 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:24:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=136400, interval=2822 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:46][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:24:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=136800, interval=2580 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=137200, interval=2501 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=137600, interval=2497 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=138000, interval=2506 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:24:51][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 403 Hz (interval: 2481 us)
+[0m[1;32m[2026:04:13:11:24:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=138400, interval=2501 us (target=2481 us), buffer=1
+[0m[1;32m[2026:04:13:11:24:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=138800, interval=2507 us (target=2481 us), buffer=5
+[0m[1;32m[2026:04:13:11:24:52][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=139200, interval=2513 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:24:54][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:24:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=139600, interval=1273 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=140000, interval=2506 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=140400, interval=2501 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:24:57][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:24:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=140800, interval=2309 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:24:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=141200, interval=2453 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:24:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=141600, interval=2498 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:25:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=142000, interval=2801 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=142400, interval=2319 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=142800, interval=2476 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:25:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=143200, interval=2498 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:25:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=143600, interval=2556 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:25:04][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:25:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=144000, interval=2286 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:06][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=144400, interval=2498 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:25:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=144800, interval=2512 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=145200, interval=2549 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:09][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:25:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=145600, interval=2498 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=146000, interval=1542 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:10][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=146400, interval=2452 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:25:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=146800, interval=2502 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:25:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=147200, interval=2558 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:25:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=147600, interval=2549 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:25:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=148000, interval=2506 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:25:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=148400, interval=2241 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:16][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 393 Hz (interval: 2544 us)
+[0m[1;32m[2026:04:13:11:25:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=148800, interval=2655 us (target=2544 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:18][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=149200, interval=2518 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:25:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=149600, interval=2485 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=150000, interval=799 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:21][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:25:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=150400, interval=2580 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=150800, interval=2498 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:22][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=151200, interval=2616 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:25:24][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 397 Hz (interval: 2518 us)
+[0m[1;32m[2026:04:13:11:25:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=151600, interval=313 us (target=2518 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=152000, interval=2563 us (target=2518 us), buffer=4
+[0m[1;32m[2026:04:13:11:25:25][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 400 Hz (interval: 2500 us)
+[0m[1;32m[2026:04:13:11:25:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=152400, interval=2466 us (target=2500 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:27][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=152800, interval=2492 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:25:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=153200, interval=2539 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:25:28][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:25:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=153600, interval=2013 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:30][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=154000, interval=2483 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=154400, interval=2492 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:25:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=154800, interval=2295 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=155200, interval=2964 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=155600, interval=2497 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:25:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=156000, interval=2503 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:25:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=156400, interval=2499 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:25:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=156800, interval=2512 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:25:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=157200, interval=2564 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:25:39][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:25:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=157600, interval=2512 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:25:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=158000, interval=2298 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:40][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=158400, interval=2451 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:25:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=158800, interval=2483 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:25:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=159200, interval=2502 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:25:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=159600, interval=2498 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:25:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=160000, interval=2496 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:25:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=160400, interval=2479 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:25:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=160800, interval=2501 us (target=2512 us), buffer=15
+[0m[1;32m[2026:04:13:11:25:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=161200, interval=2511 us (target=2512 us), buffer=14
+[0m[1;32m[2026:04:13:11:25:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=161600, interval=2509 us (target=2512 us), buffer=13
+[0m[1;32m[2026:04:13:11:25:49][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:25:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=162000, interval=2505 us (target=2506 us), buffer=12
+[0m[1;32m[2026:04:13:11:25:51][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 393 Hz (interval: 2544 us)
+[0m[1;32m[2026:04:13:11:25:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=162400, interval=2500 us (target=2544 us), buffer=11
+[0m[1;32m[2026:04:13:11:25:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=162800, interval=2553 us (target=2544 us), buffer=10
+[0m[1;32m[2026:04:13:11:25:52][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 404 Hz (interval: 2475 us)
+[0m[1;32m[2026:04:13:11:25:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=163200, interval=2499 us (target=2475 us), buffer=9
+[0m[1;32m[2026:04:13:11:25:54][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=163600, interval=2489 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:25:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=164000, interval=2510 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:25:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=164400, interval=2511 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:25:57][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:25:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=164800, interval=2498 us (target=2506 us), buffer=10
+[0m[1;32m[2026:04:13:11:25:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=165200, interval=2500 us (target=2506 us), buffer=9
+[0m[1;32m[2026:04:13:11:25:58][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:25:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=165600, interval=2476 us (target=2512 us), buffer=8
+[0m[1;32m[2026:04:13:11:26:00][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:26:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=166000, interval=2500 us (target=2506 us), buffer=7
+[0m[1;32m[2026:04:13:11:26:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=166400, interval=2613 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:26:01][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=166800, interval=218 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:03][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:26:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=167200, interval=2829 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=167600, interval=2561 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:26:04][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=168000, interval=2522 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=168400, interval=2498 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:26:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=168800, interval=2508 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:26:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=169200, interval=2326 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=169600, interval=79 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=170000, interval=2511 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=170400, interval=2815 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=170800, interval=2663 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=171200, interval=2571 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:26:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=171600, interval=2553 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:26:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=172000, interval=2498 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:26:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=172400, interval=2456 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:26:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=172800, interval=2705 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=173200, interval=2589 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=173600, interval=819 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=174000, interval=2465 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:21][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:26:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=174400, interval=2390 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=174800, interval=2513 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:26:22][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=175200, interval=2498 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:26:24][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:26:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=175600, interval=2690 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=176000, interval=2688 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:25][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=176400, interval=2454 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:27][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 396 Hz (interval: 2525 us)
+[0m[1;32m[2026:04:13:11:26:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=176800, interval=2523 us (target=2525 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=177200, interval=2689 us (target=2525 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:28][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 401 Hz (interval: 2493 us)
+[0m[1;32m[2026:04:13:11:26:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=177600, interval=2513 us (target=2493 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:30][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=178000, interval=2606 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:26:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=178400, interval=2606 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:26:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=178800, interval=132 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=179200, interval=10718 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:26:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=179600, interval=2435 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:34][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:26:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=180000, interval=2987 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=180400, interval=2507 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=180800, interval=1833 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:37][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=181200, interval=2433 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:26:39][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:26:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=181600, interval=2124 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=182000, interval=2526 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:40][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=182400, interval=2486 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:42][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:26:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=182800, interval=2497 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:26:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=183200, interval=76 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:43][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;33m[2026:04:13:11:26:44][WARN][api.cpp:imu_smooth_sender_routine:413]: [IMU RT] Too far behind (7809 us), resetting timing
+[0m[1;32m[2026:04:13:11:26:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=183600, interval=2498 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=184000, interval=2483 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:26:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=184400, interval=2387 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:46][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:26:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=184800, interval=1611 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=185200, interval=2498 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:26:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=185600, interval=2504 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:26:49][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 397 Hz (interval: 2518 us)
+[0m[1;32m[2026:04:13:11:26:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=186000, interval=2511 us (target=2518 us), buffer=7
+[0m[1;32m[2026:04:13:11:26:51][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:26:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=186400, interval=2502 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:26:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=186800, interval=2499 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:26:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=187200, interval=2487 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=187600, interval=2462 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:26:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=188000, interval=2501 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:26:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=188400, interval=2447 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:26:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=188800, interval=2499 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:26:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=189200, interval=2488 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:26:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=189600, interval=2499 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:27:00][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=190000, interval=2501 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:27:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=190400, interval=2510 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:27:01][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=190800, interval=2521 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:27:03][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=191200, interval=2311 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=191600, interval=2435 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:27:04][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=192000, interval=5361 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=192400, interval=2368 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=192800, interval=2573 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=193200, interval=2475 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=193600, interval=2510 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:27:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=194000, interval=2554 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:27:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=194400, interval=2498 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:27:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=194800, interval=2527 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:27:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=195200, interval=2500 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:27:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=195600, interval=2485 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=196000, interval=2411 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:27:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=196400, interval=2437 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:27:16][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=196800, interval=2494 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:27:18][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=197200, interval=4989 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=197600, interval=3306 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:19][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 397 Hz (interval: 2518 us)
+[0m[1;32m[2026:04:13:11:27:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=198000, interval=2407 us (target=2518 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:21][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=198400, interval=2570 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:27:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=198800, interval=2237 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:22][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=199200, interval=89 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=199600, interval=2362 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=200000, interval=2499 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:27:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=200400, interval=2520 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:27:27][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=200800, interval=2477 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=201200, interval=2644 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:28][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=201600, interval=2486 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:27:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=202000, interval=2498 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:27:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=202400, interval=2554 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=202800, interval=2483 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=203200, interval=2498 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:27:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=203600, interval=2679 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:34][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=204000, interval=2471 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:36][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=204400, interval=3236 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=204800, interval=2513 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:27:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=205200, interval=2497 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:27:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=205600, interval=2245 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=206000, interval=2240 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:40][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=206400, interval=2769 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:42][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=206800, interval=2501 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:27:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=207200, interval=2549 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:27:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=207600, interval=2498 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:27:45][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 402 Hz (interval: 2487 us)
+[0m[1;32m[2026:04:13:11:27:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=208000, interval=2488 us (target=2487 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=208400, interval=144 us (target=2487 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:46][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=208800, interval=2339 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=209200, interval=2534 us (target=2506 us), buffer=0
+[0m[1;33m[2026:04:13:11:27:49][WARN][api.cpp:imu_smooth_sender_routine:413]: [IMU RT] Too far behind (5994 us), resetting timing
+[0m[1;32m[2026:04:13:11:27:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=209600, interval=2470 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:49][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=210000, interval=3203 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=210400, interval=2490 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:27:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=210800, interval=2514 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:27:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=211200, interval=2501 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:27:54][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:27:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=211600, interval=2496 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:27:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=212000, interval=89 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:55][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:27:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=212400, interval=87 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:27:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=212800, interval=2494 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:27:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=213200, interval=2466 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:27:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=213600, interval=2382 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=214000, interval=2397 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=214400, interval=3187 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=214800, interval=2496 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:03][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=215200, interval=2503 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=215600, interval=3978 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:04][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=216000, interval=2555 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=216400, interval=2553 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:28:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=216800, interval=2499 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:28:07][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 396 Hz (interval: 2525 us)
+[0m[1;32m[2026:04:13:11:28:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=217200, interval=2517 us (target=2525 us), buffer=7
+[0m[1;32m[2026:04:13:11:28:09][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=217600, interval=2544 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:28:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=218000, interval=2494 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:28:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=218400, interval=6279 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:28:12][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=218800, interval=2505 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:28:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=219200, interval=2508 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:13][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=219600, interval=2508 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:28:15][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=220000, interval=3643 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=220400, interval=2501 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:16][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=220800, interval=2178 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:18][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=221200, interval=2516 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:28:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=221600, interval=2499 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:28:19][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=222000, interval=2555 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=222400, interval=2445 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:28:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=222800, interval=2499 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:28:22][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=223200, interval=2560 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:28:24][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=223600, interval=2448 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:28:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=224000, interval=2498 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:28:25][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=224400, interval=2777 us (target=2506 us), buffer=7
+[0m[1;32m[2026:04:13:11:28:27][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=224800, interval=2571 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:28:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=225200, interval=2675 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=225600, interval=2639 us (target=2512 us), buffer=10
+[0m[1;32m[2026:04:13:11:28:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=226000, interval=2502 us (target=2512 us), buffer=9
+[0m[1;32m[2026:04:13:11:28:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=226400, interval=2606 us (target=2512 us), buffer=8
+[0m[1;32m[2026:04:13:11:28:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=226800, interval=2495 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:28:33][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=227200, interval=2550 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:28:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=227600, interval=2494 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:28:35][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=228000, interval=2498 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:28:36][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=228400, interval=2482 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:28:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=228800, interval=2536 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:28:38][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=229200, interval=2514 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=229600, interval=2561 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:28:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=230000, interval=2594 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=230400, interval=2510 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=230800, interval=1602 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=231200, interval=2519 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=231600, interval=2489 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:28:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=232000, interval=2500 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:28:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=232400, interval=2445 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=232800, interval=2494 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:28:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=233200, interval=2532 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:28:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=233600, interval=2466 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=234000, interval=1055 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=234400, interval=2498 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=234800, interval=2592 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=235200, interval=2106 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=235600, interval=2412 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:28:56][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:28:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=236000, interval=2461 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:28:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=236400, interval=2389 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:28:57][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:28:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=236800, interval=2496 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:28:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=237200, interval=2507 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:29:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=237600, interval=2502 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:29:00][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 404 Hz (interval: 2475 us)
+[0m[1;32m[2026:04:13:11:29:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=238000, interval=2537 us (target=2475 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:02][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:29:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=238400, interval=2622 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=238800, interval=2573 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=239200, interval=2503 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:29:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=239600, interval=1903 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=240000, interval=2505 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:29:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=240400, interval=2503 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=240800, interval=2498 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:29:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=241200, interval=2623 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=241600, interval=2541 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=242000, interval=2848 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=242400, interval=469 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=242800, interval=2442 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=243200, interval=2570 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:29:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=243600, interval=2547 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:29:15][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 401 Hz (interval: 2493 us)
+[0m[1;32m[2026:04:13:11:29:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=244000, interval=2553 us (target=2493 us), buffer=5
+[0m[1;32m[2026:04:13:11:29:17][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:29:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=244400, interval=2484 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:29:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=244800, interval=2515 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=245200, interval=2596 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=245600, interval=2506 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=246000, interval=2459 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=246400, interval=2505 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:29:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=246800, interval=2539 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=247200, interval=3003 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=247600, interval=2494 us (target=2512 us), buffer=7
+[0m[1;32m[2026:04:13:11:29:26][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:29:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=248000, interval=2489 us (target=2506 us), buffer=6
+[0m[1;32m[2026:04:13:11:29:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=248400, interval=2516 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:27][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:29:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=248800, interval=2507 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:29:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=249200, interval=2495 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:29:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=249600, interval=2488 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:29:30][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:29:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=250000, interval=2436 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:32][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:29:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=250400, interval=2597 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=250800, interval=2508 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=251200, interval=2555 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:35][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:29:35][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=251600, interval=2505 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:29:36][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=252000, interval=2499 us (target=2506 us), buffer=1
+[0m[1;32m[2026:04:13:11:29:37][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=252400, interval=2475 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:38][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:29:38][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=252800, interval=2520 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:39][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=253200, interval=2508 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:29:40][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=253600, interval=2798 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:41][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=254000, interval=2492 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:29:42][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=254400, interval=2507 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:29:43][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=254800, interval=2560 us (target=2512 us), buffer=1
+[0m[1;32m[2026:04:13:11:29:44][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=255200, interval=2498 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:45][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=255600, interval=2573 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:45][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 405 Hz (interval: 2469 us)
+[0m[1;32m[2026:04:13:11:29:46][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=256000, interval=2513 us (target=2469 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:47][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:29:47][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=256400, interval=2515 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:29:48][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=256800, interval=2482 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:48][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 400 Hz (interval: 2500 us)
+[0m[1;32m[2026:04:13:11:29:49][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=257200, interval=2500 us (target=2500 us), buffer=1
+[0m[1;32m[2026:04:13:11:29:50][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:29:50][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=257600, interval=2502 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:29:51][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=258000, interval=2474 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:52][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=258400, interval=2493 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:29:53][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=258800, interval=2486 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:29:54][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=259200, interval=7407 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:54][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:29:55][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=259600, interval=2498 us (target=2506 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:56][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:29:56][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=260000, interval=77 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:57][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=260400, interval=2587 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:29:58][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=260800, interval=2477 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:29:59][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;33m[2026:04:13:11:29:59][WARN][api.cpp:imu_smooth_sender_routine:413]: [IMU RT] Too far behind (7104 us), resetting timing
+[0m[1;32m[2026:04:13:11:29:59][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=261200, interval=2499 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:30:00][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=261600, interval=2442 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:30:00][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:30:01][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=262000, interval=3499 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:02][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=262400, interval=2786 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:03][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=262800, interval=2495 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:30:04][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=263200, interval=2431 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:05][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=263600, interval=2514 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:30:06][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=264000, interval=2575 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:06][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:30:07][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=264400, interval=2521 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:08][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:30:08][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=264800, interval=3404 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:09][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=265200, interval=2486 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:10][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=265600, interval=2552 us (target=2512 us), buffer=6
+[0m[1;32m[2026:04:13:11:30:11][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:30:11][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=266000, interval=2551 us (target=2506 us), buffer=5
+[0m[1;32m[2026:04:13:11:30:12][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=266400, interval=2496 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:30:12][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 397 Hz (interval: 2518 us)
+[0m[1;32m[2026:04:13:11:30:13][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=266800, interval=2493 us (target=2518 us), buffer=3
+[0m[1;32m[2026:04:13:11:30:14][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:30:14][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=267200, interval=2568 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:30:15][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=267600, interval=1159 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:15][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:30:16][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=268000, interval=2407 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:17][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:30:17][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=268400, interval=2367 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:18][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=268800, interval=2503 us (target=2506 us), buffer=2
+[0m[1;32m[2026:04:13:11:30:19][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=269200, interval=2510 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:30:20][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:30:20][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=269600, interval=2675 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:21][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=270000, interval=2380 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:22][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=270400, interval=2505 us (target=2512 us), buffer=5
+[0m[1;32m[2026:04:13:11:30:23][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=270800, interval=2515 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:24][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=271200, interval=3268 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:24][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:30:25][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=271600, interval=2493 us (target=2506 us), buffer=4
+[0m[1;32m[2026:04:13:11:30:26][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 397 Hz (interval: 2518 us)
+[0m[1;32m[2026:04:13:11:30:26][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=272000, interval=2481 us (target=2518 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:27][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=272400, interval=2574 us (target=2518 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:27][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 399 Hz (interval: 2506 us)
+[0m[1;32m[2026:04:13:11:30:28][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=272800, interval=10189 us (target=2506 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:29][INFO][api.cpp:set_frequency:137]: [IMU Smooth] Frequency set to 398 Hz (interval: 2512 us)
+[0m[1;32m[2026:04:13:11:30:29][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=273200, interval=2492 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:30:30][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=273600, interval=2493 us (target=2512 us), buffer=2
+[0m[1;32m[2026:04:13:11:30:31][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=274000, interval=2523 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:32][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=274400, interval=2500 us (target=2512 us), buffer=3
+[0m[1;32m[2026:04:13:11:30:33][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=274800, interval=1454 us (target=2512 us), buffer=0
+[0m[1;32m[2026:04:13:11:30:34][INFO][api.cpp:imu_smooth_sender_routine:454]: [IMU RT Send] count=275200, interval=2501 us (target=2512 us), buffer=4
+[0m[1;32m[2026:04:13:11:30:35][INFO][api.cpp:imu_smooth_send[image_overlay_node-5] killing on exit
+[host_sdk_sample-2] killing on exit
+[0m[INFO] [1776050342.103967621]: Subscribing to: /odin1/reprojected_image and /odin1/image/undistorted[0m
+[0m[INFO] [1776050342.106014512]: Publishing to: /odin1/overlay_image (alpha=0.60)[0m
+[0m[INFO] [1776050342.117088083]: ImageOverlayNode initialized (no-sync mode)[0m
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

@@ -1,0 +1,25 @@
+WARNING: cannot create log directory [/root/.ros/log/4bf3caa2-32f6-11f1-9374-39e87c2caa0d]. Please set ROS_LOG_DIR to a writable location.
+Traceback (most recent call last):
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/__init__.py", line 347, in main
+    p.start()
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/parent.py", line 305, in start
+    self._start_infrastructure()
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/parent.py", line 254, in _start_infrastructure
+    self._load_config()
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/parent.py", line 156, in _load_config
+    self.config = roslaunch.config.load_config_default(self.roslaunch_files, self.port,
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/config.py", line 481, in load_config_default
+    config.assign_machines()
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/config.py", line 222, in assign_machines
+    if [m for m in machine_unify_dict.values() if not is_machine_local(m)]:
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/config.py", line 222, in <listcomp>
+    if [m for m in machine_unify_dict.values() if not is_machine_local(m)]:
+  File "/opt/ros/noetic/lib/python3/dist-packages/roslaunch/core.py", line 98, in is_machine_local
+    local_addresses = ['localhost'] + rosgraph.network.get_local_addresses()
+  File "/opt/ros/noetic/lib/python3/dist-packages/rosgraph/network.py", line 213, in get_local_addresses
+    for iface in netifaces.interfaces():
+PermissionError: [Errno 1] Operation not permitted
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/root/ugv/autorun2/launch/odin1_headless.launch

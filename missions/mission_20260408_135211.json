@@ -1,0 +1,7068 @@
+{
+  "mission_name": "mission_20260408_135211",
+  "created_at": "2026-04-08T13:58:01",
+  "bound_map_db": "/root/ugv/autorun2/maps/map_20260408_114223/map_20260408_114223.bin",
+  "map_frame": "map",
+  "base_frame": "odin1_base_link",
+  "sample_period": 0.2,
+  "start_pose": {
+    "x": 0.05764713014416857,
+    "y": -0.20726589548536312,
+    "z": 0.008744774843337955,
+    "yaw": -0.6550440942554012
+  },
+  "samples": [
+    {
+      "index": 0,
+      "t": 487.127,
+      "pose": {
+        "x": 0.05764713014416857,
+        "y": -0.20726589548536312,
+        "z": 0.008744774843337955,
+        "yaw_deg": -37.531261995804186
+      },
+      "snapshot": {
+        "time": "13:57:21",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": null,
+          "voltage_v": null,
+          "current_a": null,
+          "capacity_ah": null,
+          "charging": null,
+          "max_temp_c": null,
+          "min_temp_c": null
+        },
+        "io": {
+          "estop": null,
+          "remote_control": null,
+          "charge_dock": null,
+          "manual_charger": null,
+          "light_mode": null,
+          "unlock_ok": null
+        },
+        "error": {
+          "level": null,
+          "type": null,
+          "component": null,
+          "code": null
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 1,
+      "t": 487.332,
+      "pose": {
+        "x": 0.057769460368583714,
+        "y": -0.20735784125844586,
+        "z": 0.008922046549305406,
+        "yaw_deg": -37.496851933105894
+      },
+      "snapshot": {
+        "time": "13:57:21",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.8,
+          "current_a": -1.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 2,
+      "t": 487.55,
+      "pose": {
+        "x": 0.057649646914166464,
+        "y": -0.20735419871082733,
+        "z": 0.009008063508237006,
+        "yaw_deg": -37.47898081576256
+      },
+      "snapshot": {
+        "time": "13:57:21",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": -0.07
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 3,
+      "t": 487.774,
+      "pose": {
+        "x": 0.05762609112875333,
+        "y": -0.20749794588504572,
+        "z": 0.009170892661113785,
+        "yaw_deg": -37.43148379819346
+      },
+      "snapshot": {
+        "time": "13:57:21",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 4,
+      "t": 487.985,
+      "pose": {
+        "x": 0.057537242111544276,
+        "y": -0.20791985390648393,
+        "z": 0.00947496471396822,
+        "yaw_deg": -37.446424322676684
+      },
+      "snapshot": {
+        "time": "13:57:22",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 5,
+      "t": 488.214,
+      "pose": {
+        "x": 0.05733713416977163,
+        "y": -0.207907053906371,
+        "z": 0.009581994594197275,
+        "yaw_deg": -37.45404589641358
+      },
+      "snapshot": {
+        "time": "13:57:22",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 6,
+      "t": 488.431,
+      "pose": {
+        "x": 0.05725661140116916,
+        "y": -0.2080247079036344,
+        "z": 0.009636318222354008,
+        "yaw_deg": -37.45950380811311
+      },
+      "snapshot": {
+        "time": "13:57:22",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": -0.01
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 7,
+      "t": 488.647,
+      "pose": {
+        "x": 0.05737402256932891,
+        "y": -0.20803328005964047,
+        "z": 0.00948929952624168,
+        "yaw_deg": -37.46864261103666
+      },
+      "snapshot": {
+        "time": "13:57:22",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 8,
+      "t": 488.853,
+      "pose": {
+        "x": 0.05731437126477778,
+        "y": -0.20798756723380674,
+        "z": 0.009595344483428617,
+        "yaw_deg": -37.47803560935505
+      },
+      "snapshot": {
+        "time": "13:57:23",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 9,
+      "t": 489.057,
+      "pose": {
+        "x": 0.05802839715711047,
+        "y": -0.20843748835016507,
+        "z": 0.009095072069737175,
+        "yaw_deg": -37.435835178358246
+      },
+      "snapshot": {
+        "time": "13:57:23",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 10,
+      "t": 489.269,
+      "pose": {
+        "x": 0.05803170919840761,
+        "y": -0.2084684974632534,
+        "z": 0.009010045814170123,
+        "yaw_deg": -37.43416400583409
+      },
+      "snapshot": {
+        "time": "13:57:23",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 11,
+      "t": 489.489,
+      "pose": {
+        "x": 0.05802572566163723,
+        "y": -0.2084673096048732,
+        "z": 0.008942047390471945,
+        "yaw_deg": -37.432362179120545
+      },
+      "snapshot": {
+        "time": "13:57:23",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 12,
+      "t": 489.708,
+      "pose": {
+        "x": 0.058085901850492345,
+        "y": -0.20826935129776208,
+        "z": 0.00898020619728644,
+        "yaw_deg": -37.44381038551665
+      },
+      "snapshot": {
+        "time": "13:57:23",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 13,
+      "t": 489.931,
+      "pose": {
+        "x": 0.058045532907763375,
+        "y": -0.20833148451107888,
+        "z": 0.00898215837893399,
+        "yaw_deg": -37.44696506708887
+      },
+      "snapshot": {
+        "time": "13:57:24",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 14,
+      "t": 490.139,
+      "pose": {
+        "x": 0.0580785379094715,
+        "y": -0.20828624667010553,
+        "z": 0.00904319284495067,
+        "yaw_deg": -37.44079859288534
+      },
+      "snapshot": {
+        "time": "13:57:24",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 15,
+      "t": 490.357,
+      "pose": {
+        "x": 0.058101481906711806,
+        "y": -0.20829211353666502,
+        "z": 0.009080599745145636,
+        "yaw_deg": -37.437098684971794
+      },
+      "snapshot": {
+        "time": "13:57:24",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 16,
+      "t": 490.561,
+      "pose": {
+        "x": 0.05814774846920338,
+        "y": -0.20839820005347368,
+        "z": 0.008983506908132911,
+        "yaw_deg": -37.435404883864074
+      },
+      "snapshot": {
+        "time": "13:57:24",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 17,
+      "t": 490.774,
+      "pose": {
+        "x": 0.05812857420264336,
+        "y": -0.20841749286509795,
+        "z": 0.009100492089373293,
+        "yaw_deg": -37.43348658630138
+      },
+      "snapshot": {
+        "time": "13:57:24",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 18,
+      "t": 490.989,
+      "pose": {
+        "x": 0.058052675827649704,
+        "y": -0.20849220278158156,
+        "z": 0.009033022522258582,
+        "yaw_deg": -37.42995959664147
+      },
+      "snapshot": {
+        "time": "13:57:25",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 19,
+      "t": 491.211,
+      "pose": {
+        "x": 0.05808986426879306,
+        "y": -0.20853006181261485,
+        "z": 0.00909940290457131,
+        "yaw_deg": -37.43022652378939
+      },
+      "snapshot": {
+        "time": "13:57:25",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 20,
+      "t": 491.419,
+      "pose": {
+        "x": 0.05811412321238442,
+        "y": -0.2083083473622393,
+        "z": 0.009024584937271301,
+        "yaw_deg": -37.43384681128068
+      },
+      "snapshot": {
+        "time": "13:57:25",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 21,
+      "t": 491.65,
+      "pose": {
+        "x": 0.05812703221494134,
+        "y": -0.2082133755754591,
+        "z": 0.009058662302418832,
+        "yaw_deg": -37.43975536952208
+      },
+      "snapshot": {
+        "time": "13:57:25",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 22,
+      "t": 491.852,
+      "pose": {
+        "x": 0.058213995468985764,
+        "y": -0.20785019720276954,
+        "z": 0.00906695611208838,
+        "yaw_deg": -37.4355223955073
+      },
+      "snapshot": {
+        "time": "13:57:26",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 23,
+      "t": 492.055,
+      "pose": {
+        "x": 0.05819329199842175,
+        "y": -0.20806474664093938,
+        "z": 0.009007779443445461,
+        "yaw_deg": -37.43637204926063
+      },
+      "snapshot": {
+        "time": "13:57:26",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 24,
+      "t": 492.269,
+      "pose": {
+        "x": 0.058173739475888595,
+        "y": -0.2078341158970054,
+        "z": 0.008985973335280902,
+        "yaw_deg": -37.43759681093003
+      },
+      "snapshot": {
+        "time": "13:57:26",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 25,
+      "t": 492.483,
+      "pose": {
+        "x": 0.05820430318988839,
+        "y": -0.20802616010873082,
+        "z": 0.00891381092969135,
+        "yaw_deg": -37.42537427774093
+      },
+      "snapshot": {
+        "time": "13:57:26",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 26,
+      "t": 492.684,
+      "pose": {
+        "x": 0.05823678013101984,
+        "y": -0.20796712971649972,
+        "z": 0.00892985729385703,
+        "yaw_deg": -37.43430183822187
+      },
+      "snapshot": {
+        "time": "13:57:26",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 27,
+      "t": 492.885,
+      "pose": {
+        "x": 0.058264715149572,
+        "y": -0.20808063111958439,
+        "z": 0.008921759681327614,
+        "yaw_deg": -37.438647530801994
+      },
+      "snapshot": {
+        "time": "13:57:27",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 28,
+      "t": 493.098,
+      "pose": {
+        "x": 0.05830762943356048,
+        "y": -0.20785653289452577,
+        "z": 0.008941942062781231,
+        "yaw_deg": -37.45322436526381
+      },
+      "snapshot": {
+        "time": "13:57:27",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 29,
+      "t": 493.313,
+      "pose": {
+        "x": 0.0582646606874251,
+        "y": -0.20799159538466197,
+        "z": 0.008905833864869664,
+        "yaw_deg": -37.443112239813836
+      },
+      "snapshot": {
+        "time": "13:57:27",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 30,
+      "t": 493.526,
+      "pose": {
+        "x": 0.05834207614113629,
+        "y": -0.20806192608888083,
+        "z": 0.008868768589983787,
+        "yaw_deg": -37.44477644868602
+      },
+      "snapshot": {
+        "time": "13:57:27",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 31,
+      "t": 493.744,
+      "pose": {
+        "x": 0.058471730367941135,
+        "y": -0.20807869915512028,
+        "z": 0.00878674151340422,
+        "yaw_deg": -37.444414887690236
+      },
+      "snapshot": {
+        "time": "13:57:27",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 32,
+      "t": 493.951,
+      "pose": {
+        "x": 0.05849199320315472,
+        "y": -0.20796792638758432,
+        "z": 0.008872831326596147,
+        "yaw_deg": -37.448164168083885
+      },
+      "snapshot": {
+        "time": "13:57:28",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 33,
+      "t": 494.158,
+      "pose": {
+        "x": 0.05842151289242904,
+        "y": -0.20782524230046648,
+        "z": 0.008899957092767316,
+        "yaw_deg": -37.45395043080904
+      },
+      "snapshot": {
+        "time": "13:57:28",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 34,
+      "t": 494.367,
+      "pose": {
+        "x": 0.05836072029212662,
+        "y": -0.20802513942439452,
+        "z": 0.008958796922163984,
+        "yaw_deg": -37.45357274662882
+      },
+      "snapshot": {
+        "time": "13:57:28",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 35,
+      "t": 494.576,
+      "pose": {
+        "x": 0.05839154995169117,
+        "y": -0.20765946007259162,
+        "z": 0.00895209801854015,
+        "yaw_deg": -37.465876521260746
+      },
+      "snapshot": {
+        "time": "13:57:28",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 36,
+      "t": 494.789,
+      "pose": {
+        "x": 0.05833280313209993,
+        "y": -0.20792948252260685,
+        "z": 0.008930879429651652,
+        "yaw_deg": -37.46164202367938
+      },
+      "snapshot": {
+        "time": "13:57:28",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 37,
+      "t": 494.999,
+      "pose": {
+        "x": 0.05834906960766684,
+        "y": -0.20774539139633513,
+        "z": 0.008938444646238183,
+        "yaw_deg": -37.468908957469075
+      },
+      "snapshot": {
+        "time": "13:57:29",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 38,
+      "t": 495.203,
+      "pose": {
+        "x": 0.05830773418547479,
+        "y": -0.20777941494293434,
+        "z": 0.008998420317500304,
+        "yaw_deg": -37.47047086516291
+      },
+      "snapshot": {
+        "time": "13:57:29",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 39,
+      "t": 495.426,
+      "pose": {
+        "x": 0.05840404041855936,
+        "y": -0.20774764235874632,
+        "z": 0.008996437236466506,
+        "yaw_deg": -37.47334896720012
+      },
+      "snapshot": {
+        "time": "13:57:29",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 40,
+      "t": 495.649,
+      "pose": {
+        "x": 0.058366428677817606,
+        "y": -0.20768383176726513,
+        "z": 0.009007080026603572,
+        "yaw_deg": -37.465635339772945
+      },
+      "snapshot": {
+        "time": "13:57:29",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 41,
+      "t": 495.856,
+      "pose": {
+        "x": 0.058392979078117975,
+        "y": -0.2080032934154617,
+        "z": 0.009033812578472104,
+        "yaw_deg": -37.45730602299628
+      },
+      "snapshot": {
+        "time": "13:57:30",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 42,
+      "t": 496.074,
+      "pose": {
+        "x": 0.058364687411586076,
+        "y": -0.20804274838961276,
+        "z": 0.008954782768017226,
+        "yaw_deg": -37.456463472383426
+      },
+      "snapshot": {
+        "time": "13:57:30",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 43,
+      "t": 496.296,
+      "pose": {
+        "x": 0.05832192727575265,
+        "y": -0.20810397318260357,
+        "z": 0.008973736307969455,
+        "yaw_deg": -37.45572362296298
+      },
+      "snapshot": {
+        "time": "13:57:30",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 44,
+      "t": 496.498,
+      "pose": {
+        "x": 0.05825235362081441,
+        "y": -0.20812946305271252,
+        "z": 0.008981722092663456,
+        "yaw_deg": -37.45621808433983
+      },
+      "snapshot": {
+        "time": "13:57:30",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 45,
+      "t": 496.7,
+      "pose": {
+        "x": 0.05809724425845327,
+        "y": -0.20808705445054415,
+        "z": 0.00897777307282419,
+        "yaw_deg": -37.457042137250326
+      },
+      "snapshot": {
+        "time": "13:57:30",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 46,
+      "t": 496.915,
+      "pose": {
+        "x": 0.058170712963948955,
+        "y": -0.20795865216987708,
+        "z": 0.009028854755659213,
+        "yaw_deg": -37.4608309453353
+      },
+      "snapshot": {
+        "time": "13:57:31",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 47,
+      "t": 497.133,
+      "pose": {
+        "x": 0.05821032821087043,
+        "y": -0.2080568822505236,
+        "z": 0.008967769705663932,
+        "yaw_deg": -37.45562340817697
+      },
+      "snapshot": {
+        "time": "13:57:31",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 48,
+      "t": 497.361,
+      "pose": {
+        "x": 0.058161248711275405,
+        "y": -0.20794162265427438,
+        "z": 0.008934870508003932,
+        "yaw_deg": -37.45573897110302
+      },
+      "snapshot": {
+        "time": "13:57:31",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 49,
+      "t": 497.575,
+      "pose": {
+        "x": 0.058235746661162234,
+        "y": -0.20799242943333401,
+        "z": 0.008974820829821161,
+        "yaw_deg": -37.45440724578555
+      },
+      "snapshot": {
+        "time": "13:57:31",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 50,
+      "t": 497.787,
+      "pose": {
+        "x": 0.058211729553647486,
+        "y": -0.20799289524486753,
+        "z": 0.00896482288006464,
+        "yaw_deg": -37.46057557889923
+      },
+      "snapshot": {
+        "time": "13:57:31",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 51,
+      "t": 498.004,
+      "pose": {
+        "x": 0.058232879295082904,
+        "y": -0.20798636934979298,
+        "z": 0.008979826160362761,
+        "yaw_deg": -37.46104186629167
+      },
+      "snapshot": {
+        "time": "13:57:32",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 52,
+      "t": 498.21,
+      "pose": {
+        "x": 0.05821247496839385,
+        "y": -0.20810425708164246,
+        "z": 0.009035730376141223,
+        "yaw_deg": -37.460670250882686
+      },
+      "snapshot": {
+        "time": "13:57:32",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 53,
+      "t": 498.435,
+      "pose": {
+        "x": 0.058145291490563175,
+        "y": -0.208112947016476,
+        "z": 0.009227729625614512,
+        "yaw_deg": -37.45873713601953
+      },
+      "snapshot": {
+        "time": "13:57:32",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 54,
+      "t": 498.65,
+      "pose": {
+        "x": 0.05817756529735729,
+        "y": -0.20827199448347541,
+        "z": 0.0091225947156221,
+        "yaw_deg": -37.45065820801582
+      },
+      "snapshot": {
+        "time": "13:57:32",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 55,
+      "t": 498.868,
+      "pose": {
+        "x": 0.0581898102762564,
+        "y": -0.2081880455160264,
+        "z": 0.009041663307651876,
+        "yaw_deg": -37.456082972650314
+      },
+      "snapshot": {
+        "time": "13:57:33",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 56,
+      "t": 499.075,
+      "pose": {
+        "x": 0.05818847124932981,
+        "y": -0.2081580356250785,
+        "z": 0.009073688399062798,
+        "yaw_deg": -37.46511302048499
+      },
+      "snapshot": {
+        "time": "13:57:33",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 57,
+      "t": 499.287,
+      "pose": {
+        "x": 0.058139553750159584,
+        "y": -0.20823440334732038,
+        "z": 0.009111630351217712,
+        "yaw_deg": -37.46729276051704
+      },
+      "snapshot": {
+        "time": "13:57:33",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 58,
+      "t": 499.506,
+      "pose": {
+        "x": 0.05813579174452399,
+        "y": -0.2082232850273506,
+        "z": 0.009071640049625483,
+        "yaw_deg": -37.46621372029153
+      },
+      "snapshot": {
+        "time": "13:57:33",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 59,
+      "t": 499.722,
+      "pose": {
+        "x": 0.05825405195648233,
+        "y": -0.20830388422223173,
+        "z": 0.009057560987686607,
+        "yaw_deg": -37.466310743572336
+      },
+      "snapshot": {
+        "time": "13:57:33",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 60,
+      "t": 499.924,
+      "pose": {
+        "x": 0.05825455409571545,
+        "y": -0.20850890997594362,
+        "z": 0.009016390175520368,
+        "yaw_deg": -37.46486704705589
+      },
+      "snapshot": {
+        "time": "13:57:34",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.06,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 61,
+      "t": 500.128,
+      "pose": {
+        "x": 0.05865410560840503,
+        "y": -0.20896968240370004,
+        "z": 0.008745966575462998,
+        "yaw_deg": -37.470990223838484
+      },
+      "snapshot": {
+        "time": "13:57:34",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.063,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 62,
+      "t": 500.337,
+      "pose": {
+        "x": 0.07327133514587564,
+        "y": -0.21815455672358533,
+        "z": 0.009128839079687366,
+        "yaw_deg": -37.42999520120247
+      },
+      "snapshot": {
+        "time": "13:57:34",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.065,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 63,
+      "t": 500.548,
+      "pose": {
+        "x": 0.08463856365238179,
+        "y": -0.2254205826207424,
+        "z": 0.009000637826810416,
+        "yaw_deg": -37.36061036406103
+      },
+      "snapshot": {
+        "time": "13:57:34",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.074,
+          "vy_mps": 0.0,
+          "wz_dps": 8.42
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 64,
+      "t": 500.775,
+      "pose": {
+        "x": 0.09632469767278154,
+        "y": -0.23362057700246852,
+        "z": 0.009011627038918986,
+        "yaw_deg": -36.978689623268956
+      },
+      "snapshot": {
+        "time": "13:57:34",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.074,
+          "vy_mps": 0.0,
+          "wz_dps": 20.5
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 65,
+      "t": 500.984,
+      "pose": {
+        "x": 0.11054341425292544,
+        "y": -0.2436206130736182,
+        "z": 0.008826860529741343,
+        "yaw_deg": -34.47645059020201
+      },
+      "snapshot": {
+        "time": "13:57:35",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.078,
+          "vy_mps": 0.0,
+          "wz_dps": 27.59
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 66,
+      "t": 501.197,
+      "pose": {
+        "x": 0.12598152841497015,
+        "y": -0.2515668364503627,
+        "z": 0.008822681821706245,
+        "yaw_deg": -29.952519563937262
+      },
+      "snapshot": {
+        "time": "13:57:35",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.11,
+          "vy_mps": 0.0,
+          "wz_dps": 28.08
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.77,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 67,
+      "t": 501.404,
+      "pose": {
+        "x": 0.14288799969872945,
+        "y": -0.25842081807650386,
+        "z": 0.008894264786058212,
+        "yaw_deg": -24.51855643220219
+      },
+      "snapshot": {
+        "time": "13:57:35",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.123,
+          "vy_mps": 0.0,
+          "wz_dps": 12.01
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 68,
+      "t": 501.622,
+      "pose": {
+        "x": 0.17632429934169808,
+        "y": -0.26922650373872714,
+        "z": 0.008906906875981346,
+        "yaw_deg": -17.4070634420334
+      },
+      "snapshot": {
+        "time": "13:57:35",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.15,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 69,
+      "t": 501.829,
+      "pose": {
+        "x": 0.18939297111465903,
+        "y": -0.27287780516248356,
+        "z": 0.008873546639828981,
+        "yaw_deg": -16.405348717892743
+      },
+      "snapshot": {
+        "time": "13:57:35",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.207,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 70,
+      "t": 502.049,
+      "pose": {
+        "x": 0.23413773874911487,
+        "y": -0.2874189677160107,
+        "z": 0.008587900138798964,
+        "yaw_deg": -15.879244852514132
+      },
+      "snapshot": {
+        "time": "13:57:36",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.21,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 71,
+      "t": 502.262,
+      "pose": {
+        "x": 0.27192972737395776,
+        "y": -0.29823842640642784,
+        "z": 0.008719089656345876,
+        "yaw_deg": -15.761340029697683
+      },
+      "snapshot": {
+        "time": "13:57:36",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.222,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 72,
+      "t": 502.473,
+      "pose": {
+        "x": 0.3324931625594317,
+        "y": -0.3117014294063197,
+        "z": 0.008626762305582127,
+        "yaw_deg": -15.70173502142828
+      },
+      "snapshot": {
+        "time": "13:57:36",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.225,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 73,
+      "t": 502.696,
+      "pose": {
+        "x": 0.37500513047032424,
+        "y": -0.31998297169073464,
+        "z": 0.00885957358847776,
+        "yaw_deg": -15.652559029087985
+      },
+      "snapshot": {
+        "time": "13:57:36",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.211,
+          "vy_mps": 0.0,
+          "wz_dps": 9.93
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 74,
+      "t": 502.901,
+      "pose": {
+        "x": 0.4161262346276323,
+        "y": -0.3315002378191506,
+        "z": 0.009182174482273944,
+        "yaw_deg": -15.130725300052763
+      },
+      "snapshot": {
+        "time": "13:57:37",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.221,
+          "vy_mps": 0.0,
+          "wz_dps": 8.49
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 75,
+      "t": 503.109,
+      "pose": {
+        "x": 0.4571548566076281,
+        "y": -0.3412721514957423,
+        "z": 0.008907874313034036,
+        "yaw_deg": -13.16064547296864
+      },
+      "snapshot": {
+        "time": "13:57:37",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.236,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 76,
+      "t": 503.331,
+      "pose": {
+        "x": 0.49903593322060813,
+        "y": -0.3494640509907079,
+        "z": 0.008514807053198232,
+        "yaw_deg": -11.964434368609576
+      },
+      "snapshot": {
+        "time": "13:57:37",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.255,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 77,
+      "t": 503.573,
+      "pose": {
+        "x": 0.5443111249106988,
+        "y": -0.35604512709131125,
+        "z": 0.008521744502303877,
+        "yaw_deg": -11.909058633019624
+      },
+      "snapshot": {
+        "time": "13:57:37",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.219,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 78,
+      "t": 503.798,
+      "pose": {
+        "x": 0.5940454244369968,
+        "y": -0.36411819849990357,
+        "z": 0.008657985561060628,
+        "yaw_deg": -11.89702763822239
+      },
+      "snapshot": {
+        "time": "13:57:37",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.226,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 79,
+      "t": 504.041,
+      "pose": {
+        "x": 0.6630625303080359,
+        "y": -0.37916001603716437,
+        "z": 0.009432463178469817,
+        "yaw_deg": -11.77027555733859
+      },
+      "snapshot": {
+        "time": "13:57:38",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.255,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 80,
+      "t": 504.281,
+      "pose": {
+        "x": 0.7308211910489519,
+        "y": -0.39272350420773056,
+        "z": 0.009538298506131587,
+        "yaw_deg": -11.634004416110121
+      },
+      "snapshot": {
+        "time": "13:57:38",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.269,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 81,
+      "t": 504.484,
+      "pose": {
+        "x": 0.7812656537665668,
+        "y": -0.3993566832086717,
+        "z": 0.009484672050242542,
+        "yaw_deg": -11.640588162661722
+      },
+      "snapshot": {
+        "time": "13:57:38",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.26,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.76,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 82,
+      "t": 504.706,
+      "pose": {
+        "x": 0.8563888412642534,
+        "y": -0.41245416352072817,
+        "z": 0.010115158871270203,
+        "yaw_deg": -11.614114724572278
+      },
+      "snapshot": {
+        "time": "13:57:38",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.267,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.76,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 83,
+      "t": 504.927,
+      "pose": {
+        "x": 0.9050785678325961,
+        "y": -0.422377822771671,
+        "z": 0.009188956855810797,
+        "yaw_deg": -11.441504181418875
+      },
+      "snapshot": {
+        "time": "13:57:39",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.254,
+          "vy_mps": 0.0,
+          "wz_dps": 4.74
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.76,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 84,
+      "t": 505.145,
+      "pose": {
+        "x": 0.9300332345965147,
+        "y": -0.42922779142382594,
+        "z": 0.008815721658055876,
+        "yaw_deg": -11.382433997578412
+      },
+      "snapshot": {
+        "time": "13:57:39",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.247,
+          "vy_mps": 0.0,
+          "wz_dps": 19.65
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.76,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 85,
+      "t": 505.359,
+      "pose": {
+        "x": 1.0089834021220625,
+        "y": -0.43791798552727346,
+        "z": 0.00851649003811964,
+        "yaw_deg": -9.047424685945009
+      },
+      "snapshot": {
+        "time": "13:57:39",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.258,
+          "vy_mps": 0.0,
+          "wz_dps": 19.9
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 86,
+      "t": 505.578,
+      "pose": {
+        "x": 1.0592280101393534,
+        "y": -0.44260449145038594,
+        "z": 0.008477515721489012,
+        "yaw_deg": -5.057996479724001
+      },
+      "snapshot": {
+        "time": "13:57:39",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.26,
+          "vy_mps": 0.0,
+          "wz_dps": 11.19
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 87,
+      "t": 505.791,
+      "pose": {
+        "x": 1.1354782247467834,
+        "y": -0.4428787151642949,
+        "z": 0.007706604111939017,
+        "yaw_deg": 0.27326900740514637
+      },
+      "snapshot": {
+        "time": "13:57:39",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.26,
+          "vy_mps": 0.0,
+          "wz_dps": 5.42
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 88,
+      "t": 506.005,
+      "pose": {
+        "x": 1.1880511959831752,
+        "y": -0.4400422951579791,
+        "z": 0.007847666284607048,
+        "yaw_deg": 1.6374680161516701
+      },
+      "snapshot": {
+        "time": "13:57:40",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.278,
+          "vy_mps": 0.0,
+          "wz_dps": 31.34
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 89,
+      "t": 506.207,
+      "pose": {
+        "x": 1.242530343357,
+        "y": -0.43468047516024055,
+        "z": 0.008290646885584311,
+        "yaw_deg": 4.093871478105192
+      },
+      "snapshot": {
+        "time": "13:57:40",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.26,
+          "vy_mps": 0.0,
+          "wz_dps": 37.1
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 90,
+      "t": 506.429,
+      "pose": {
+        "x": 1.298225578137453,
+        "y": -0.42772268025048577,
+        "z": 0.007786665788251219,
+        "yaw_deg": 11.031385852582481
+      },
+      "snapshot": {
+        "time": "13:57:40",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.27,
+          "vy_mps": 0.0,
+          "wz_dps": 29.46
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 91,
+      "t": 506.676,
+      "pose": {
+        "x": 1.3752213445865484,
+        "y": -0.40237124444805095,
+        "z": 0.008580239401402274,
+        "yaw_deg": 20.905567696493367
+      },
+      "snapshot": {
+        "time": "13:57:40",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.272,
+          "vy_mps": 0.0,
+          "wz_dps": 41.59
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 92,
+      "t": 506.878,
+      "pose": {
+        "x": 1.4265501407156462,
+        "y": -0.3770544474085723,
+        "z": 0.009018209326478236,
+        "yaw_deg": 28.126161637881793
+      },
+      "snapshot": {
+        "time": "13:57:41",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.264,
+          "vy_mps": 0.0,
+          "wz_dps": 34.59
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 93,
+      "t": 507.103,
+      "pose": {
+        "x": 1.4726413189444525,
+        "y": -0.34568092289761787,
+        "z": 0.009312423950377227,
+        "yaw_deg": 36.16634550163199
+      },
+      "snapshot": {
+        "time": "13:57:41",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.272,
+          "vy_mps": 0.0,
+          "wz_dps": 17.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.5,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 94,
+      "t": 507.322,
+      "pose": {
+        "x": 1.5108992893551807,
+        "y": -0.30830960226972304,
+        "z": 0.009408122996113235,
+        "yaw_deg": 41.85147805385893
+      },
+      "snapshot": {
+        "time": "13:57:41",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.267,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 95,
+      "t": 507.532,
+      "pose": {
+        "x": 1.549131819768728,
+        "y": -0.27002917830925033,
+        "z": 0.009623243027091624,
+        "yaw_deg": 44.09978830103088
+      },
+      "snapshot": {
+        "time": "13:57:41",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.268,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 96,
+      "t": 507.754,
+      "pose": {
+        "x": 1.6078643254290126,
+        "y": -0.21524255115308807,
+        "z": 0.010254679457647542,
+        "yaw_deg": 44.235383600489065
+      },
+      "snapshot": {
+        "time": "13:57:41",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.27,
+          "vy_mps": 0.0,
+          "wz_dps": 4.94
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 97,
+      "t": 507.96,
+      "pose": {
+        "x": 1.6427333641096125,
+        "y": -0.17656952972997836,
+        "z": 0.00963253517336329,
+        "yaw_deg": 44.25186533134386
+      },
+      "snapshot": {
+        "time": "13:57:42",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.267,
+          "vy_mps": 0.0,
+          "wz_dps": 17.9
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 98,
+      "t": 508.176,
+      "pose": {
+        "x": 1.680505062927254,
+        "y": -0.1344761944998233,
+        "z": 0.00998896659010042,
+        "yaw_deg": 46.42483358680812
+      },
+      "snapshot": {
+        "time": "13:57:42",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.272,
+          "vy_mps": 0.0,
+          "wz_dps": 15.37
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 99,
+      "t": 508.399,
+      "pose": {
+        "x": 1.7354850499845142,
+        "y": -0.07186173515187466,
+        "z": 0.010723841963228037,
+        "yaw_deg": 51.06805212895358
+      },
+      "snapshot": {
+        "time": "13:57:42",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.268,
+          "vy_mps": 0.0,
+          "wz_dps": 26.24
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 100,
+      "t": 508.602,
+      "pose": {
+        "x": 1.7521631493127348,
+        "y": -0.050285404170641465,
+        "z": 0.010882222942535364,
+        "yaw_deg": 53.0041338431629
+      },
+      "snapshot": {
+        "time": "13:57:42",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.265,
+          "vy_mps": 0.0,
+          "wz_dps": 23.51
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 101,
+      "t": 508.814,
+      "pose": {
+        "x": 1.7939076289697973,
+        "y": 0.02080295868850479,
+        "z": 0.012054531739734097,
+        "yaw_deg": 60.58803472216015
+      },
+      "snapshot": {
+        "time": "13:57:42",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.263,
+          "vy_mps": 0.0,
+          "wz_dps": 12.7
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 102,
+      "t": 509.028,
+      "pose": {
+        "x": 1.818953168433328,
+        "y": 0.07001398928842137,
+        "z": 0.012423397951487433,
+        "yaw_deg": 64.29897606249867
+      },
+      "snapshot": {
+        "time": "13:57:43",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.255,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 103,
+      "t": 509.245,
+      "pose": {
+        "x": 1.8403963145903461,
+        "y": 0.11760444954813454,
+        "z": 0.011923180291709638,
+        "yaw_deg": 65.9979744642759
+      },
+      "snapshot": {
+        "time": "13:57:43",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.21,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.8,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 104,
+      "t": 509.467,
+      "pose": {
+        "x": 1.8587246327249447,
+        "y": 0.1623667226440074,
+        "z": 0.011937895580085303,
+        "yaw_deg": 66.1472714799516
+      },
+      "snapshot": {
+        "time": "13:57:43",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.136,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 105,
+      "t": 509.678,
+      "pose": {
+        "x": 1.8740470987660809,
+        "y": 0.196921445150397,
+        "z": 0.012047782998124694,
+        "yaw_deg": 66.1628038093716
+      },
+      "snapshot": {
+        "time": "13:57:43",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.031,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 106,
+      "t": 509.882,
+      "pose": {
+        "x": 1.8823391365067286,
+        "y": 0.21899036760907167,
+        "z": 0.012100508953640883,
+        "yaw_deg": 66.13576895104727
+      },
+      "snapshot": {
+        "time": "13:57:44",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.032,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 107,
+      "t": 510.089,
+      "pose": {
+        "x": 1.883868917603311,
+        "y": 0.21639288554323285,
+        "z": 0.012125168005894072,
+        "yaw_deg": 65.99525699599188
+      },
+      "snapshot": {
+        "time": "13:57:44",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.217,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 108,
+      "t": 510.304,
+      "pose": {
+        "x": 1.8750559830084135,
+        "y": 0.19125742523391323,
+        "z": 0.012088920681746081,
+        "yaw_deg": 65.99826467627292
+      },
+      "snapshot": {
+        "time": "13:57:44",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.206,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 109,
+      "t": 510.508,
+      "pose": {
+        "x": 1.8675814588503596,
+        "y": 0.17321734245640205,
+        "z": 0.011647497836075242,
+        "yaw_deg": 65.93540525621886
+      },
+      "snapshot": {
+        "time": "13:57:44",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.149,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 110,
+      "t": 510.73,
+      "pose": {
+        "x": 1.8478600584228402,
+        "y": 0.12613935174403487,
+        "z": 0.011245896339607674,
+        "yaw_deg": 65.78506722846821
+      },
+      "snapshot": {
+        "time": "13:57:44",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.154,
+          "vy_mps": 0.0,
+          "wz_dps": 5.1
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 111,
+      "t": 510.949,
+      "pose": {
+        "x": 1.829283368538638,
+        "y": 0.08082443263650721,
+        "z": 0.01169601593924333,
+        "yaw_deg": 66.57156209581844
+      },
+      "snapshot": {
+        "time": "13:57:45",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.166,
+          "vy_mps": 0.0,
+          "wz_dps": 15.79
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 112,
+      "t": 511.18,
+      "pose": {
+        "x": 1.8178096639024137,
+        "y": 0.04949894064483312,
+        "z": 0.011886853379166904,
+        "yaw_deg": 68.79117256837054
+      },
+      "snapshot": {
+        "time": "13:57:45",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.151,
+          "vy_mps": 0.0,
+          "wz_dps": 18.73
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 113,
+      "t": 511.383,
+      "pose": {
+        "x": 1.808942046435009,
+        "y": 0.019974092407644167,
+        "z": 0.011814943083864986,
+        "yaw_deg": 72.64571770456321
+      },
+      "snapshot": {
+        "time": "13:57:45",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.092,
+          "vy_mps": 0.0,
+          "wz_dps": 7.01
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 114,
+      "t": 511.584,
+      "pose": {
+        "x": 1.8019172774405796,
+        "y": -0.005410758063380233,
+        "z": 0.011795327560646354,
+        "yaw_deg": 75.77907536999058
+      },
+      "snapshot": {
+        "time": "13:57:45",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.086,
+          "vy_mps": 0.0,
+          "wz_dps": 2.1
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 115,
+      "t": 511.797,
+      "pose": {
+        "x": 1.799986686883459,
+        "y": -0.013859938482320838,
+        "z": 0.011891420369797163,
+        "yaw_deg": 76.47890986474131
+      },
+      "snapshot": {
+        "time": "13:57:45",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.06,
+          "vy_mps": 0.0,
+          "wz_dps": -3.02
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 116,
+      "t": 512.001,
+      "pose": {
+        "x": 1.7959729711699834,
+        "y": -0.03437396955833047,
+        "z": 0.011383565198041352,
+        "yaw_deg": 77.22914354689958
+      },
+      "snapshot": {
+        "time": "13:57:46",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.123,
+          "vy_mps": 0.0,
+          "wz_dps": -24.34
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 117,
+      "t": 512.203,
+      "pose": {
+        "x": 1.7940309958835419,
+        "y": -0.045722401446135735,
+        "z": 0.011254240581119797,
+        "yaw_deg": 76.51680985271372
+      },
+      "snapshot": {
+        "time": "13:57:46",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.149,
+          "vy_mps": 0.0,
+          "wz_dps": -49.67
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 118,
+      "t": 512.42,
+      "pose": {
+        "x": 1.7826402015265328,
+        "y": -0.09516457816329287,
+        "z": 0.010993810288293892,
+        "yaw_deg": 65.35337425221051
+      },
+      "snapshot": {
+        "time": "13:57:46",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.14,
+          "vy_mps": 0.0,
+          "wz_dps": -51.49
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.68,
+          "current_a": -3.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 119,
+      "t": 512.643,
+      "pose": {
+        "x": 1.7688058890661948,
+        "y": -0.12527643189460871,
+        "z": 0.011436693925239567,
+        "yaw_deg": 54.676101050118724
+      },
+      "snapshot": {
+        "time": "13:57:46",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.135,
+          "vy_mps": 0.0,
+          "wz_dps": -47.58
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.68,
+          "current_a": -3.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 120,
+      "t": 512.853,
+      "pose": {
+        "x": 1.7500902812775903,
+        "y": -0.15106372805483198,
+        "z": 0.011578877980772465,
+        "yaw_deg": 45.29758846059805
+      },
+      "snapshot": {
+        "time": "13:57:47",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.136,
+          "vy_mps": 0.0,
+          "wz_dps": -48.09
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.68,
+          "current_a": -3.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 121,
+      "t": 513.075,
+      "pose": {
+        "x": 1.729392450456401,
+        "y": -0.1736950302014518,
+        "z": 0.011380926549274153,
+        "yaw_deg": 35.86804707109449
+      },
+      "snapshot": {
+        "time": "13:57:47",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.143,
+          "vy_mps": 0.0,
+          "wz_dps": -38.67
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.68,
+          "current_a": -3.2,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 122,
+      "t": 513.287,
+      "pose": {
+        "x": 1.7047377167743698,
+        "y": -0.19246831082024318,
+        "z": 0.011426639496729918,
+        "yaw_deg": 26.578584443550135
+      },
+      "snapshot": {
+        "time": "13:57:47",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.145,
+          "vy_mps": 0.0,
+          "wz_dps": -19.29
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 123,
+      "t": 513.492,
+      "pose": {
+        "x": 1.6646495904982417,
+        "y": -0.21176163576424997,
+        "z": 0.011801084140769465,
+        "yaw_deg": 16.618883902519876
+      },
+      "snapshot": {
+        "time": "13:57:47",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.158,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 124,
+      "t": 513.705,
+      "pose": {
+        "x": 1.6348124489687907,
+        "y": -0.22106331808401913,
+        "z": 0.012700886912644373,
+        "yaw_deg": 14.592801527362122
+      },
+      "snapshot": {
+        "time": "13:57:47",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.17,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 125,
+      "t": 513.919,
+      "pose": {
+        "x": 1.6046653744885604,
+        "y": -0.22992323569294762,
+        "z": 0.013107484708617835,
+        "yaw_deg": 14.44802329626412
+      },
+      "snapshot": {
+        "time": "13:57:48",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.176,
+          "vy_mps": 0.0,
+          "wz_dps": -21.85
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 126,
+      "t": 514.128,
+      "pose": {
+        "x": 1.5729678583026465,
+        "y": -0.23971488231015153,
+        "z": 0.012689445064426302,
+        "yaw_deg": 13.52086976249232
+      },
+      "snapshot": {
+        "time": "13:57:48",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.155,
+          "vy_mps": 0.0,
+          "wz_dps": -29.6
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.4,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 127,
+      "t": 514.356,
+      "pose": {
+        "x": 1.5371909841247844,
+        "y": -0.25135719499497633,
+        "z": 0.01212025016685203,
+        "yaw_deg": 8.710395367666298
+      },
+      "snapshot": {
+        "time": "13:57:48",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.169,
+          "vy_mps": 0.0,
+          "wz_dps": -14.38
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.1,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 128,
+      "t": 514.575,
+      "pose": {
+        "x": 1.487349988983071,
+        "y": -0.2564727828897772,
+        "z": 0.011724555819456563,
+        "yaw_deg": 1.0007802028700237
+      },
+      "snapshot": {
+        "time": "13:57:48",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.241,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.1,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 129,
+      "t": 514.789,
+      "pose": {
+        "x": 1.446724392064132,
+        "y": -0.2578822821700828,
+        "z": 0.011632526626324288,
+        "yaw_deg": -0.3061253615860156
+      },
+      "snapshot": {
+        "time": "13:57:48",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.251,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.1,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 130,
+      "t": 515.013,
+      "pose": {
+        "x": 1.4039553011986392,
+        "y": -0.2589487433060584,
+        "z": 0.01162400723555448,
+        "yaw_deg": -0.3242411495599326
+      },
+      "snapshot": {
+        "time": "13:57:49",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.338,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.1,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 131,
+      "t": 515.226,
+      "pose": {
+        "x": 1.3515719996649118,
+        "y": -0.2613018744437986,
+        "z": 0.011240383958325106,
+        "yaw_deg": -0.3738377132652536
+      },
+      "snapshot": {
+        "time": "13:57:49",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.36,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.1,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 132,
+      "t": 515.435,
+      "pose": {
+        "x": 1.2833044326254313,
+        "y": -0.2616453213734903,
+        "z": 0.01124009962836724,
+        "yaw_deg": -0.421964039392638
+      },
+      "snapshot": {
+        "time": "13:57:49",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.332,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.72,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 133,
+      "t": 515.649,
+      "pose": {
+        "x": 1.2096076624200616,
+        "y": -0.26295325685598947,
+        "z": 0.011157552170038307,
+        "yaw_deg": -0.4935650300160568
+      },
+      "snapshot": {
+        "time": "13:57:49",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.317,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.72,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 134,
+      "t": 515.865,
+      "pose": {
+        "x": 1.108989458076962,
+        "y": -0.2650957051759828,
+        "z": 0.010955060192441173,
+        "yaw_deg": -0.6015272950771154
+      },
+      "snapshot": {
+        "time": "13:57:50",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.311,
+          "vy_mps": 0.0,
+          "wz_dps": -18.11
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.72,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 135,
+      "t": 516.084,
+      "pose": {
+        "x": 1.0455709678072864,
+        "y": -0.26639167581969847,
+        "z": 0.010826469206748866,
+        "yaw_deg": -1.7223809306345128
+      },
+      "snapshot": {
+        "time": "13:57:50",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.282,
+          "vy_mps": 0.0,
+          "wz_dps": -14.62
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.72,
+          "current_a": -2.0,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 136,
+      "t": 516.287,
+      "pose": {
+        "x": 0.9819832974115257,
+        "y": -0.26470282890127556,
+        "z": 0.010533428256990086,
+        "yaw_deg": -5.8116747235238835
+      },
+      "snapshot": {
+        "time": "13:57:50",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.275,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 137,
+      "t": 516.502,
+      "pose": {
+        "x": 0.9268451433243523,
+        "y": -0.25919942978855526,
+        "z": 0.011054760469362128,
+        "yaw_deg": -8.229468790437478
+      },
+      "snapshot": {
+        "time": "13:57:50",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.268,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 138,
+      "t": 516.715,
+      "pose": {
+        "x": 0.8749721201975169,
+        "y": -0.25182420782508874,
+        "z": 0.011211347548833805,
+        "yaw_deg": -8.345616494882439
+      },
+      "snapshot": {
+        "time": "13:57:50",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.283,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 139,
+      "t": 516.927,
+      "pose": {
+        "x": 0.7956184009441968,
+        "y": -0.24231864517091897,
+        "z": 0.011364561894159006,
+        "yaw_deg": -8.435260789815144
+      },
+      "snapshot": {
+        "time": "13:57:51",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.252,
+          "vy_mps": 0.0,
+          "wz_dps": -8.14
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 140,
+      "t": 517.154,
+      "pose": {
+        "x": 0.7689688620626398,
+        "y": -0.23870063987950574,
+        "z": 0.011122369442129633,
+        "yaw_deg": -8.476079410803553
+      },
+      "snapshot": {
+        "time": "13:57:51",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.252,
+          "vy_mps": 0.0,
+          "wz_dps": -6.27
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.73,
+          "current_a": -2.3,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 141,
+      "t": 517.365,
+      "pose": {
+        "x": 0.6917915478416804,
+        "y": -0.22815474765476973,
+        "z": 0.01063724489917211,
+        "yaw_deg": -10.903146489453476
+      },
+      "snapshot": {
+        "time": "13:57:51",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.24,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 142,
+      "t": 517.576,
+      "pose": {
+        "x": 0.6166101040937935,
+        "y": -0.213913753096635,
+        "z": 0.01149805241198486,
+        "yaw_deg": -11.807889535770856
+      },
+      "snapshot": {
+        "time": "13:57:51",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.207,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 143,
+      "t": 517.797,
+      "pose": {
+        "x": 0.5712811921453343,
+        "y": -0.20727193740158076,
+        "z": 0.010995344361751001,
+        "yaw_deg": -11.87673230477012
+      },
+      "snapshot": {
+        "time": "13:57:51",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.182,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 144,
+      "t": 518.008,
+      "pose": {
+        "x": 0.5523663973096032,
+        "y": -0.20443037256712598,
+        "z": 0.01104569843931464,
+        "yaw_deg": -11.906626524118723
+      },
+      "snapshot": {
+        "time": "13:57:52",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.17,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 145,
+      "t": 518.234,
+      "pose": {
+        "x": 0.499603529842003,
+        "y": -0.19506652318109569,
+        "z": 0.011289064541816649,
+        "yaw_deg": -12.025197076941964
+      },
+      "snapshot": {
+        "time": "13:57:52",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.17,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.74,
+          "current_a": -1.9,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 146,
+      "t": 518.456,
+      "pose": {
+        "x": 0.46757133837437725,
+        "y": -0.18721445553868565,
+        "z": 0.011976018761880765,
+        "yaw_deg": -12.09269417778564
+      },
+      "snapshot": {
+        "time": "13:57:52",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.124,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 147,
+      "t": 518.677,
+      "pose": {
+        "x": 0.4239449345668919,
+        "y": -0.17919676682189087,
+        "z": 0.012149955216912077,
+        "yaw_deg": -12.17457087017831
+      },
+      "snapshot": {
+        "time": "13:57:52",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.229,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 148,
+      "t": 518.911,
+      "pose": {
+        "x": 0.3880089912767487,
+        "y": -0.17214710624133914,
+        "z": 0.012204642846980238,
+        "yaw_deg": -12.231284605225582
+      },
+      "snapshot": {
+        "time": "13:57:53",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.264,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 149,
+      "t": 519.122,
+      "pose": {
+        "x": 0.34345209140500293,
+        "y": -0.16513466347003608,
+        "z": 0.011890183842253542,
+        "yaw_deg": -12.271331614885034
+      },
+      "snapshot": {
+        "time": "13:57:53",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.233,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 150,
+      "t": 519.341,
+      "pose": {
+        "x": 0.2958818855762469,
+        "y": -0.15674650752799446,
+        "z": 0.011810204675555342,
+        "yaw_deg": -12.304344550838916
+      },
+      "snapshot": {
+        "time": "13:57:53",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.236,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.6,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 151,
+      "t": 519.544,
+      "pose": {
+        "x": 0.2533411972727123,
+        "y": -0.1480822016681404,
+        "z": 0.01201594553948325,
+        "yaw_deg": -12.360282881749736
+      },
+      "snapshot": {
+        "time": "13:57:53",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": -0.015,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.76,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 152,
+      "t": 519.761,
+      "pose": {
+        "x": 0.19086883417355266,
+        "y": -0.13649364472627443,
+        "z": 0.011490220347506701,
+        "yaw_deg": -12.458049564498902
+      },
+      "snapshot": {
+        "time": "13:57:53",
+        "motion": {
+          "gear": "4t4d",
+          "vx_mps": 0.059,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.76,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 153,
+      "t": 519.974,
+      "pose": {
+        "x": 0.19133919645410546,
+        "y": -0.13660647682053137,
+        "z": 0.01151007642939569,
+        "yaw_deg": -12.487560764969688
+      },
+      "snapshot": {
+        "time": "13:57:54",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.76,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 154,
+      "t": 520.183,
+      "pose": {
+        "x": 0.20176994307651558,
+        "y": -0.13882399643850815,
+        "z": 0.011715119727582511,
+        "yaw_deg": -12.520191682889529
+      },
+      "snapshot": {
+        "time": "13:57:54",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.76,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 155,
+      "t": 520.385,
+      "pose": {
+        "x": 0.20217956168847456,
+        "y": -0.1389671415938662,
+        "z": 0.0112909567842076,
+        "yaw_deg": -12.529196248046706
+      },
+      "snapshot": {
+        "time": "13:57:54",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 156,
+      "t": 520.608,
+      "pose": {
+        "x": 0.20203141032912011,
+        "y": -0.13866731614514588,
+        "z": 0.011216226870101514,
+        "yaw_deg": -12.527119692388109
+      },
+      "snapshot": {
+        "time": "13:57:54",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 157,
+      "t": 520.808,
+      "pose": {
+        "x": 0.20158654279247076,
+        "y": -0.13886981634494694,
+        "z": 0.01106910073053491,
+        "yaw_deg": -12.531261798380845
+      },
+      "snapshot": {
+        "time": "13:57:54",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 158,
+      "t": 521.027,
+      "pose": {
+        "x": 0.20155509596173132,
+        "y": -0.13892365562032946,
+        "z": 0.011198058385857135,
+        "yaw_deg": -12.531829083290107
+      },
+      "snapshot": {
+        "time": "13:57:55",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 159,
+      "t": 521.233,
+      "pose": {
+        "x": 0.20259785718953827,
+        "y": -0.1391371766991669,
+        "z": 0.011393770674376864,
+        "yaw_deg": -12.516639552139607
+      },
+      "snapshot": {
+        "time": "13:57:55",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 160,
+      "t": 521.436,
+      "pose": {
+        "x": 0.20253127882320004,
+        "y": -0.13908430249455955,
+        "z": 0.011423822062203956,
+        "yaw_deg": -12.512037250599544
+      },
+      "snapshot": {
+        "time": "13:57:55",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 161,
+      "t": 521.639,
+      "pose": {
+        "x": 0.20292889641019424,
+        "y": -0.13927450909243683,
+        "z": 0.011365619847734912,
+        "yaw_deg": -12.497982582570142
+      },
+      "snapshot": {
+        "time": "13:57:55",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 162,
+      "t": 521.858,
+      "pose": {
+        "x": 0.20317753874433436,
+        "y": -0.1392594824167134,
+        "z": 0.011238606857404822,
+        "yaw_deg": -12.497633332047856
+      },
+      "snapshot": {
+        "time": "13:57:56",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    },
+    {
+      "index": 163,
+      "t": 522.075,
+      "pose": {
+        "x": 0.20364332670064214,
+        "y": -0.13938679453105773,
+        "z": 0.011410451343983465,
+        "yaw_deg": -12.47483769406427
+      },
+      "snapshot": {
+        "time": "13:57:56",
+        "motion": {
+          "gear": "disable",
+          "vx_mps": 0.0,
+          "vy_mps": 0.0,
+          "wz_dps": 0.0
+        },
+        "battery": {
+          "soc_pct": 47,
+          "voltage_v": 24.75,
+          "current_a": -1.7,
+          "capacity_ah": 9.4,
+          "charging": false,
+          "max_temp_c": 23.0,
+          "min_temp_c": 23.0
+        },
+        "io": {
+          "estop": false,
+          "remote_control": true,
+          "charge_dock": false,
+          "manual_charger": false,
+          "light_mode": "auto",
+          "unlock_ok": false
+        },
+        "error": {
+          "level": "none",
+          "type": "none",
+          "component": "default",
+          "code": "0x000000"
+        },
+        "ultrasonic_mm": {}
+      }
+    }
+  ]
+}

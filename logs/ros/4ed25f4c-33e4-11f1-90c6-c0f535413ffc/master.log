@@ -1,0 +1,209 @@
+[rosmaster.main][INFO] 2026-04-09 15:18:30,134: initialization complete, waiting for shutdown
+[rosmaster.main][INFO] 2026-04-09 15:18:30,134: Starting ROS Master Node
+[xmlrpc][INFO] 2026-04-09 15:18:30,136: XML-RPC server binding to 0.0.0.0:11311
+[xmlrpc][INFO] 2026-04-09 15:18:30,137: Started XML-RPC server [http://orangepi5pro:11311/]
+[rosmaster.master][INFO] 2026-04-09 15:18:30,137: Master initialized: port[11311], uri[http://orangepi5pro:11311/]
+[xmlrpc][INFO] 2026-04-09 15:18:30,137: xml rpc node: starting XML-RPC server
+[rosmaster.master][INFO] 2026-04-09 15:18:30,215: +PARAM [/run_id] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,218: +PARAM [/roslaunch/uris/host_orangepi5pro__42157] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,299: +PUB [/rosout] /autorun_localization_12615_1775719108738 http://orangepi5pro:36855/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,309: +SERVICE [/autorun_localization_12615_1775719108738/get_loggers] /autorun_localization_12615_1775719108738 http://orangepi5pro:36855/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,312: +SERVICE [/autorun_localization_12615_1775719108738/set_logger_level] /autorun_localization_12615_1775719108738 http://orangepi5pro:36855/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,339: +PARAM [/rosversion] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,343: +PARAM [/rosdistro] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,344: +PARAM [/host_sdk_sample/config_file] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,345: +PARAM [/pcd2depth_node/register_keys/strict_usb3.0_check] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,345: +PARAM [/pcd2depth_node/register_keys/use_host_ros_time] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,347: +SERVICE [/rosout/get_loggers] /rosout http://orangepi5pro:45053/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,347: +PARAM [/pcd2depth_node/register_keys/streamctrl] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,349: +PARAM [/pcd2depth_node/register_keys/sendrgbcompressed] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,350: +SERVICE [/rosout/set_logger_level] /rosout http://orangepi5pro:45053/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,350: +PARAM [/pcd2depth_node/register_keys/sendrgb] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,351: +PARAM [/pcd2depth_node/register_keys/sendrgbundistort] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,352: +PARAM [/pcd2depth_node/register_keys/sendimu] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,352: +PARAM [/pcd2depth_node/register_keys/enable_imu_smooth] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,353: +PARAM [/pcd2depth_node/register_keys/imu_smooth_frequency] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,353: +PARAM [/pcd2depth_node/register_keys/sendodom] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,353: +PARAM [/pcd2depth_node/register_keys/send_odom_baselink_tf] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,353: +PARAM [/pcd2depth_node/register_keys/senddtof] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,353: +PARAM [/pcd2depth_node/register_keys/cloud_raw_confidence_threshold] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,353: +PARAM [/pcd2depth_node/register_keys/dtof_fps] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,353: +PARAM [/pcd2depth_node/register_keys/sendcloudslam] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,353: +PARAM [/pcd2depth_node/register_keys/sendcloudrender] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,354: +PUB [/rosout_agg] /rosout http://orangepi5pro:45053/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,354: +PARAM [/pcd2depth_node/register_keys/senddepth] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,355: +PARAM [/pcd2depth_node/register_keys/sendreprojection] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,355: +PARAM [/pcd2depth_node/register_keys/sendoverlay] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,356: +PARAM [/pcd2depth_node/register_keys/overlay_reprojected_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,357: +PARAM [/pcd2depth_node/register_keys/overlay_camera_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,358: +PARAM [/pcd2depth_node/register_keys/overlay_output_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,359: +PARAM [/pcd2depth_node/register_keys/overlay_alpha] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,361: +SUB [/rosout] /rosout http://orangepi5pro:45053/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,362: +PARAM [/pcd2depth_node/register_keys/recorddata] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,363: +PARAM [/pcd2depth_node/register_keys/devstatuslog] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,363: +PARAM [/pcd2depth_node/register_keys/save_log] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,363: +PARAM [/pcd2depth_node/register_keys/pubintensitygray] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,364: +PARAM [/pcd2depth_node/register_keys/showpath] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,364: +PARAM [/pcd2depth_node/register_keys/showcamerapose] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,364: +PARAM [/pcd2depth_node/register_keys/custom_map_mode] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,364: +PARAM [/pcd2depth_node/register_keys/custom_init_pos] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,364: +PARAM [/pcd2depth_node/register_keys/relocalization_map_abs_path] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,364: +PARAM [/pcd2depth_node/register_keys/mapping_result_dest_dir] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,364: +PARAM [/pcd2depth_node/register_keys/mapping_result_file_name] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,365: +PARAM [/pcd2depth_node/register_keys/sendimagemask] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,365: +PARAM [/pcd2depth_node/register_keys/image_mask_abs_path] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,365: +PARAM [/pcd2depth_node/register_keys/resetalgo] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,365: +PARAM [/pcd2depth_node/calib_file_path] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,365: +PARAM [/cloud_reprojection_node/register_keys/strict_usb3.0_check] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,365: +PARAM [/cloud_reprojection_node/register_keys/use_host_ros_time] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,365: +PARAM [/cloud_reprojection_node/register_keys/streamctrl] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,366: +PARAM [/cloud_reprojection_node/register_keys/sendrgbcompressed] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,366: +PARAM [/cloud_reprojection_node/register_keys/sendrgb] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,366: +PARAM [/cloud_reprojection_node/register_keys/sendrgbundistort] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,366: +PARAM [/cloud_reprojection_node/register_keys/sendimu] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,366: +PARAM [/cloud_reprojection_node/register_keys/enable_imu_smooth] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,366: +PARAM [/cloud_reprojection_node/register_keys/imu_smooth_frequency] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,366: +PARAM [/cloud_reprojection_node/register_keys/sendodom] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,367: +PARAM [/cloud_reprojection_node/register_keys/send_odom_baselink_tf] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,367: +PARAM [/cloud_reprojection_node/register_keys/senddtof] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,367: +PARAM [/cloud_reprojection_node/register_keys/cloud_raw_confidence_threshold] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,367: +PARAM [/cloud_reprojection_node/register_keys/dtof_fps] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,367: +PARAM [/cloud_reprojection_node/register_keys/sendcloudslam] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,367: +PARAM [/cloud_reprojection_node/register_keys/sendcloudrender] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,367: +PARAM [/cloud_reprojection_node/register_keys/senddepth] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/sendreprojection] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/sendoverlay] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/overlay_reprojected_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/overlay_camera_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/overlay_output_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/overlay_alpha] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/recorddata] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/devstatuslog] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,368: +PARAM [/cloud_reprojection_node/register_keys/save_log] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/pubintensitygray] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/showpath] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/showcamerapose] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/custom_map_mode] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/custom_init_pos] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/relocalization_map_abs_path] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/mapping_result_dest_dir] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/mapping_result_file_name] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,369: +PARAM [/cloud_reprojection_node/register_keys/sendimagemask] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/cloud_reprojection_node/register_keys/image_mask_abs_path] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/cloud_reprojection_node/register_keys/resetalgo] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/cloud_reprojection_node/calib_file_path] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/image_overlay_node/register_keys/strict_usb3.0_check] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/image_overlay_node/register_keys/use_host_ros_time] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/image_overlay_node/register_keys/streamctrl] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/image_overlay_node/register_keys/sendrgbcompressed] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/image_overlay_node/register_keys/sendrgb] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/image_overlay_node/register_keys/sendrgbundistort] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,370: +PARAM [/image_overlay_node/register_keys/sendimu] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,371: +PARAM [/image_overlay_node/register_keys/enable_imu_smooth] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,371: +PARAM [/image_overlay_node/register_keys/imu_smooth_frequency] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,371: +PARAM [/image_overlay_node/register_keys/sendodom] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,371: +PARAM [/image_overlay_node/register_keys/send_odom_baselink_tf] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,371: +PARAM [/image_overlay_node/register_keys/senddtof] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,371: +PARAM [/image_overlay_node/register_keys/cloud_raw_confidence_threshold] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,371: +PARAM [/image_overlay_node/register_keys/dtof_fps] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,371: +PARAM [/image_overlay_node/register_keys/sendcloudslam] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/sendcloudrender] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/senddepth] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/sendreprojection] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/sendoverlay] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/overlay_reprojected_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/overlay_camera_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/overlay_output_topic] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/overlay_alpha] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/recorddata] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,372: +PARAM [/image_overlay_node/register_keys/devstatuslog] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/save_log] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/pubintensitygray] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/showpath] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/showcamerapose] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/custom_map_mode] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/custom_init_pos] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/relocalization_map_abs_path] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/mapping_result_dest_dir] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/mapping_result_file_name] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/sendimagemask] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/image_mask_abs_path] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,373: +PARAM [/image_overlay_node/register_keys/resetalgo] by /roslaunch
+[rosmaster.master][INFO] 2026-04-09 15:18:30,435: +SERVICE [/autorun_localization_12615_1775719108738/tf2_frames] /autorun_localization_12615_1775719108738 http://orangepi5pro:36855/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,442: +SUB [/tf] /autorun_localization_12615_1775719108738 http://orangepi5pro:36855/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,452: +SUB [/tf_static] /autorun_localization_12615_1775719108738 http://orangepi5pro:36855/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,564: +PUB [/rosout] /pcd2depth_node http://orangepi5pro:36983/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,568: +SERVICE [/pcd2depth_node/get_loggers] /pcd2depth_node http://orangepi5pro:36983/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,571: +SERVICE [/pcd2depth_node/set_logger_level] /pcd2depth_node http://orangepi5pro:36983/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,576: +PUB [/rosout] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,577: +SERVICE [/image_overlay_node/get_loggers] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,578: +CACHEDPARAM [/rosout_disable_topics_generation] by /pcd2depth_node
+[rosmaster.master][INFO] 2026-04-09 15:18:30,579: +SERVICE [/image_overlay_node/set_logger_level] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,585: +PUB [/rosout] /cloud_reprojection_node http://orangepi5pro:37513/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,586: +CACHEDPARAM [/rosout_disable_topics_generation] by /image_overlay_node
+[rosmaster.master][INFO] 2026-04-09 15:18:30,586: +SERVICE [/cloud_reprojection_node/get_loggers] /cloud_reprojection_node http://orangepi5pro:37513/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,587: +SERVICE [/cloud_reprojection_node/set_logger_level] /cloud_reprojection_node http://orangepi5pro:37513/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,591: +CACHEDPARAM [/rosout_disable_topics_generation] by /cloud_reprojection_node
+[rosmaster.master][INFO] 2026-04-09 15:18:30,593: +SUB [/odin1/reprojected_image] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,597: +SUB [/odin1/image/undistorted] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,598: +PUB [/odin1/overlay_image] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,641: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:36983/']
+[rosmaster.master][INFO] 2026-04-09 15:18:30,650: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:36983/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:30,651: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:36983/', 'http://orangepi5pro:44139/']
+[rosmaster.master][INFO] 2026-04-09 15:18:30,653: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:36983/', 'http://orangepi5pro:44139/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:30,653: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:36983/', 'http://orangepi5pro:44139/', 'http://orangepi5pro:37513/']
+[rosmaster.master][INFO] 2026-04-09 15:18:30,654: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:36983/', 'http://orangepi5pro:44139/', 'http://orangepi5pro:37513/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:30,858: -PUB [/rosout] /pcd2depth_node http://orangepi5pro:36983/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,861: -PUB [/rosout] /cloud_reprojection_node http://orangepi5pro:37513/
+[rosmaster.master][INFO] 2026-04-09 15:18:30,863: -SERVICE [/pcd2depth_node/get_loggers] /pcd2depth_node rosrpc://orangepi5pro:45495
+[rosmaster.master][INFO] 2026-04-09 15:18:30,866: -SERVICE [/cloud_reprojection_node/get_loggers] /cloud_reprojection_node rosrpc://orangepi5pro:59921
+[rosmaster.master][INFO] 2026-04-09 15:18:30,868: -SERVICE [/pcd2depth_node/set_logger_level] /pcd2depth_node rosrpc://orangepi5pro:45495
+[rosmaster.master][INFO] 2026-04-09 15:18:30,870: -SERVICE [/cloud_reprojection_node/set_logger_level] /cloud_reprojection_node rosrpc://orangepi5pro:59921
+[rosmaster.master][INFO] 2026-04-09 15:18:30,872: -CACHEDPARAM [/rosout_disable_topics_generation] by /pcd2depth_node
+[rosmaster.master][INFO] 2026-04-09 15:18:30,873: -CACHEDPARAM [/rosout_disable_topics_generation] by /cloud_reprojection_node
+[rosmaster.master][INFO] 2026-04-09 15:18:30,948: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:44139/', 'http://orangepi5pro:37513/']
+[rosmaster.master][INFO] 2026-04-09 15:18:30,953: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:44139/', 'http://orangepi5pro:37513/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:30,953: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:44139/']
+[rosmaster.master][INFO] 2026-04-09 15:18:30,955: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:44139/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:31,384: +PUB [/rosout] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,386: +SERVICE [/host_sdk_sample/get_loggers] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,387: +SERVICE [/host_sdk_sample/set_logger_level] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,389: +PUB [/odin1/imu] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,390: +PUB [/odin1/image] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,391: +PUB [/odin1/cloud_raw] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,392: +PUB [/odin1/cloud_slam] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,393: +PUB [/odin1/odometry] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,394: +PUB [/odin1/odometry_highfreq] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,395: +PUB [/odin1/path] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,396: +PUB [/odin1/camera_pose_visual] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,397: +PUB [/odin1/cloud_render] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,398: +PUB [/odin1/image/compressed] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,399: +PUB [/odin1/image/undistorted] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,400: +PUB [/odin1/image/intensity_gray] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,401: +PUB [/odin1/wiwc] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,403: +PUB [/tf] /host_sdk_sample http://orangepi5pro:44437/
+[rosmaster.master][INFO] 2026-04-09 15:18:31,432: +CACHEDPARAM [/rosout_disable_topics_generation] by /host_sdk_sample
+[rosmaster.master][INFO] 2026-04-09 15:18:31,452: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:44139/', 'http://orangepi5pro:44437/']
+[rosmaster.master][INFO] 2026-04-09 15:18:31,456: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:44139/', 'http://orangepi5pro:44437/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:31,456: publisherUpdate[/odin1/image/undistorted] -> http://orangepi5pro:44139/ ['http://orangepi5pro:44437/']
+[rosmaster.master][INFO] 2026-04-09 15:18:31,457: publisherUpdate[/tf] -> http://orangepi5pro:36855/ ['http://orangepi5pro:44437/']
+[rosmaster.master][INFO] 2026-04-09 15:18:31,460: publisherUpdate[/odin1/image/undistorted] -> http://orangepi5pro:44139/ ['http://orangepi5pro:44437/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:31,464: publisherUpdate[/tf] -> http://orangepi5pro:36855/ ['http://orangepi5pro:44437/']: sec=0.01, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:31,778: +CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.master][INFO] 2026-04-09 15:18:37,380: -PUB [/rosout] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:37,383: -PUB [/odin1/overlay_image] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:37,385: -SUB [/odin1/reprojected_image] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:37,386: -SUB [/odin1/image/undistorted] /image_overlay_node http://orangepi5pro:44139/
+[rosmaster.master][INFO] 2026-04-09 15:18:37,387: -SERVICE [/image_overlay_node/get_loggers] /image_overlay_node rosrpc://orangepi5pro:41577
+[rosmaster.master][INFO] 2026-04-09 15:18:37,388: -SERVICE [/image_overlay_node/set_logger_level] /image_overlay_node rosrpc://orangepi5pro:41577
+[rosmaster.master][INFO] 2026-04-09 15:18:37,389: -CACHEDPARAM [/rosout_disable_topics_generation] by /image_overlay_node
+[rosmaster.master][INFO] 2026-04-09 15:18:37,473: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:44437/']
+[rosmaster.master][INFO] 2026-04-09 15:18:37,477: publisherUpdate[/rosout] -> http://orangepi5pro:45053/ ['http://orangepi5pro:36855/', 'http://orangepi5pro:44437/']: sec=0.00, result=[1, '', 0]
+[rosmaster.master][INFO] 2026-04-09 15:18:38,479: -PUB [/rosout_agg] /rosout http://orangepi5pro:45053/
+[rosmaster.master][INFO] 2026-04-09 15:18:38,482: -SUB [/rosout] /rosout http://orangepi5pro:45053/
+[rosmaster.master][INFO] 2026-04-09 15:18:38,484: -SERVICE [/rosout/get_loggers] /rosout rosrpc://orangepi5pro:36845
+[rosmaster.master][INFO] 2026-04-09 15:18:38,487: -SERVICE [/rosout/set_logger_level] /rosout rosrpc://orangepi5pro:36845
+[rosmaster.master][INFO] 2026-04-09 15:18:38,489: -CACHEDPARAM [/rosout/omit_topics] by /rosout
+[rosmaster.main][INFO] 2026-04-09 15:18:38,619: keyboard interrupt, will exit
+[rosmaster.main][INFO] 2026-04-09 15:18:38,620: stopping master...
+[rospy.core][INFO] 2026-04-09 15:18:38,620: signal_shutdown [atexit]

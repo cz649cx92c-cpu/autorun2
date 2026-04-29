@@ -1,0 +1,3 @@
+logging to /root/ugv/autorun2/logs/ros/c8667f3e-34b4-11f1-bef0-c0f535413ffc/rosout.log
+re-publishing aggregated messages to /rosout_agg
+subscribed to /rosout

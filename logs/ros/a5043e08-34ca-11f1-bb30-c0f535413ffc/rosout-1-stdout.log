@@ -1,0 +1,4 @@
+logging to /root/ugv/autorun2/logs/ros/a5043e08-34ca-11f1-bb30-c0f535413ffc/rosout.log
+re-publishing aggregated messages to /rosout_agg
+subscribed to /rosout
+Error in XmlRpcClient::writeRequest: write error (Connection refused).
